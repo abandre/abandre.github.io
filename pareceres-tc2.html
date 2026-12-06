@@ -1,0 +1,47 @@
+---
+layout: page
+title: "TC2 - Consulta de pareceres (2s2026)"
+---
+
+<p>Informe seu RA para consultar o parecer do seu trabalho.</p>
+
+<form id="consulta-parecer" data-url="{{ '/docs/pareceres2s26.json' | relative_url }}">
+  <label for="ra">RA</label>
+  <input id="ra" name="ra" type="text" required autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="consulta-status">
+  <button type="submit">Consultar parecer</button>
+</form>
+
+<p id="consulta-status" role="status" aria-live="polite"></p>
+<article id="parecer" aria-label="Parecer do trabalho" hidden></article>
+
+<noscript><p>Ative o JavaScript do navegador para consultar seu parecer.</p></noscript>
+
+<p><a href="{{ '/tc2.html' | relative_url }}">Voltar para TC2</a></p>
+
+<style>
+  #consulta-parecer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  #consulta-parecer input,
+  #consulta-parecer button {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 0.5rem;
+    font: inherit;
+  }
+  #parecer {
+    overflow-wrap: anywhere;
+  }
+  #parecer p {
+    white-space: pre-line;
+  }
+  #parecer li {
+    margin-bottom: 1rem;
+  }
+</style>
+
+<script src="{{ '/assets/js/pareceres-tc2.js' | relative_url }}" defer></script>

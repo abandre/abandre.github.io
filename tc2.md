@@ -5,6 +5,10 @@ title: "TC2 - Trabalho de Conclusão 2 (2s2026)"
 
 #### **2s2026**
 
+### Pareceres
+
+[Consulte o parecer do seu trabalho pelo RA]({{ '/pareceres-tc2.html' | relative_url }}).
+
 ### Cronograma
 
 - [17/11/2026] - Entraga da versão final do relatório
