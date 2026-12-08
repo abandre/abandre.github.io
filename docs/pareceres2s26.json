@@ -1,6 +1,7 @@
 [
   {
     "id": "Bernardo",
+    "ra": "G810DG9",
     "aluno": "Bernardo de Oliveira Rodrigues dos Santos",
     "titulo": "O uso adequado da IA e a importância de sua regulamentação",
     "pontos": [
@@ -76,6 +77,7 @@
   },
   {
     "id": "Clara",
+    "ra": "G759826",
     "aluno": "Clara Chavarette Zanetti",
     "titulo": "Desenvolvimento de um aplicativo móvel para identificação de interesses digitais e recomendação de atividades — Fênix Focus",
     "pontos": [
@@ -151,6 +153,7 @@
   },
   {
     "id": "Felipe",
+    "ra": "N065AH0",
     "aluno": "Felipe Cassimiro dos Santos",
     "titulo": "Avaliação comparativa de LLMs abertos e proprietários na classificação de doenças em plantas usando imagens e prompting avançado",
     "pontos": [
@@ -226,6 +229,7 @@
   },
   {
     "id": "Gabriel",
+    "ra": "N056797",
     "aluno": "Gabriel Mossarelli Mofatto",
     "titulo": "DaltoQuest: plataforma web gamificada para triagem precoce e conscientização sobre discromatopsias congênitas baseada em modelagem psicofísica de cores",
     "pontos": [
@@ -310,6 +314,7 @@
   },
   {
     "id": "Guilherme",
+    "ra": "G8354H0",
     "aluno": "Guilherme Gouvêa Marrafon",
     "titulo": "Desenvolvimento de sistema de monitoramento metabólico e predição glicêmica baseado em dados de sensores CGM",
     "pontos": [
@@ -386,6 +391,7 @@
   },
   {
     "id": "Iago",
+    "ra": "G792548",
     "aluno": "Iago Pedreira Traldi",
     "titulo": "Desenvolvimento de um aplicativo de apoio à execução de checklists aeronáuticos com interação por voz e inteligência artificial local — IA-Copilot",
     "pontos": [
@@ -461,6 +467,7 @@
   },
   {
     "id": "isaac",
+    "ra": "G769368",
     "aluno": "Isaac Vinícius de Carvalho Amorim",
     "titulo": "TradeOn: desenvolvimento e avaliação experimental de um sistema automatizado para análise do mercado de criptomoedas",
     "pontos": [
@@ -536,6 +543,7 @@
   },
   {
     "id": "Jean",
+    "ra": "N070DJ1",
     "aluno": "Jean Franchesco Guzdinskas D’andrea",
     "titulo": "Sistema inteligente de controle financeiro pessoal com análise comportamental e recomendações personalizadas — Finanças Já",
     "pontos": [
@@ -611,6 +619,7 @@
   },
   {
     "id": "Kayky",
+    "ra": "F3511B8",
     "aluno": "Kayky Azevedo da Rocha",
     "titulo": "Sistema de recomendação educacional inteligente com inteligência artificial explicável (XAI) para estudantes",
     "pontos": [
@@ -686,6 +695,7 @@
   },
   {
     "id": "Leonardo",
+    "ra": "N092394",
     "aluno": "Leonardo Testa de Miranda",
     "titulo": "SelfHosted: plataforma educacional para introdução à hospedagem própria de serviços",
     "pontos": [
@@ -761,6 +771,7 @@
   },
   {
     "id": "Lucas",
+    "ra": "N248076",
     "aluno": "Lucas Juny Murad",
     "titulo": "Inclusão digital e promoção da saúde: desenvolvimento de um aplicativo para idosos em academias",
     "pontos": [
@@ -836,6 +847,7 @@
   },
   {
     "id": "Mateus",
+    "ra": "N0479B4",
     "aluno": "Mateus Honório dos Santos",
     "titulo": "Desenvolvimento de uma plataforma digital para apoio à criação de novos negócios — Educa+",
     "pontos": [
@@ -905,6 +917,7 @@
   },
   {
     "id": "Murilo",
+    "ra": "G76BHE4",
     "aluno": "Murilo Cesar Zerbato Aleixo",
     "titulo": "Sistema inteligente de avaliação e gestão do conhecimento operacional com suporte de inteligência artificial — CapacitaCorp",
     "pontos": [
@@ -981,6 +994,7 @@
   },
   {
     "id": "Nathali",
+    "ra": "G766725",
     "aluno": "Nathali Vitoria Santos de Lima",
     "titulo": "ColdStock: sistema web para controle de estoque de produtos refrigerados",
     "pontos": [
@@ -1056,6 +1070,7 @@
   },
   {
     "id": "Rafael Lucas",
+    "ra": "G797752",
     "aluno": "Rafael Lucas Segal Ramos",
     "titulo": "Modernize: sistema web integrado para gestão fiscal e monitoramento empresarial",
     "pontos": [
@@ -1131,6 +1146,7 @@
   },
   {
     "id": "Ricardo",
+    "ra": "G862AB6",
     "aluno": "Ricardo Teixeira Leme Braguim",
     "titulo": "Sistema de monitoramento de qualidade da água em pesqueiro utilizando sensores IoT e plataforma flutuante com alimentação fotovoltaica",
     "pontos": [
@@ -1206,6 +1222,7 @@
   },
   {
     "id": "Tiago",
+    "ra": "G76AHF6",
     "aluno": "Tiago do Carmo Geraldino",
     "titulo": "Controle semafórico adaptativo e monitoramento de tráfego com visão computacional",
     "pontos": [
@@ -1281,6 +1298,7 @@
   },
   {
     "id": "Vinícius",
+    "ra": "F3520C5",
     "aluno": "Vinícius Araujo de Freitas",
     "titulo": "Compartilhaê: plataforma web distribuída para doação de alimentos entre pessoas físicas",
     "pontos": [
@@ -1356,6 +1374,7 @@
   },
   {
     "id": "Vitor",
+    "ra": "G7870J2",
     "aluno": "Vitor Aparecido Lavezzo",
     "titulo": "Sistema inteligente para explicação e recomendação de ações diante de anomalias detectadas por regras e Machine Learning — AnomalyDetect",
     "pontos": [
@@ -1431,6 +1450,7 @@
   },
   {
     "id": "Ygor",
+    "ra": "G84FJJ9",
     "aluno": "Ygor Vinicius Gomes Pereira",
     "titulo": "SafeWork: sistema inteligente de identificação e mitigação de riscos de acidentes de trabalho",
     "pontos": [
