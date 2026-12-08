@@ -1,7 +1,6 @@
 [
   {
     "id": "Bernardo",
-    "ra": "G810DG9",
     "aluno": "Bernardo de Oliveira Rodrigues dos Santos",
     "titulo": "O uso adequado da IA e a importância de sua regulamentação",
     "pontos": [
@@ -69,233 +68,14 @@
       "Que divergências entre os referenciais impedem transpor diretamente o modelo europeu ao Brasil?"
     ],
     "nota_tecnica": 6.5,
-    "nota_final": 6.9,
-    "ajuste": 0.4,
+    "nota_final": 7.0,
+    "ajuste": 0.5,
     "arquivo": "Bernardo_Oliveira_Bernardo_TCC final.docx",
-    "sha256": "3445f774afbf0266ab26574a700144330823a76c2d2f882ae820b2590c4d0623"
-  },
-  {
-    "id": "Nathali",
-    "ra": "G766725",
-    "aluno": "Nathali Vitoria Santos de Lima",
-    "titulo": "ColdStock: sistema web para controle de estoque de produtos refrigerados",
-    "pontos": [
-      0.9,
-      0.8,
-      0.8,
-      1.4,
-      0.5,
-      1.1
-    ],
-    "meritos": "Problema operacional delimitado; distingue entrada, transferência e venda; considera unidade-base, transação e deduplicação. O texto declara com clareza os dados sintéticos, as funções pendentes e a ausência de comprovação de ganhos comerciais.",
-    "avaliacao": "O documento apresenta uma prova técnica inicial, com lógica de negócio pertinente, mas evidência experimental insuficiente para um TCC concluído. Faltam testes documentados das operações centrais e uma discussão mais consistente da contribuição frente a soluções existentes. A extensão reduzida não é o motivo da nota; a principal limitação é a validação ausente.",
-    "apontamentos": [
-      [
-        "Alta",
-        "p. 7, seção 1.5; p. 13, seções 4.1–4.3",
-        "A avaliação é limitada à inspeção de interface e código, sem teste formal.",
-        "Executar e registrar casos com estado inicial, requisição, resultado esperado e observado: recebimento, transferência, saldo insuficiente, venda repetida, item inválido e falha com reversão da transação."
-      ],
-      [
-        "Alta",
-        "p. 11, seção 3.5, Código 2",
-        "A deduplicação é mostrada por consulta anterior à inserção; a transação e as restrições não aparecem no trecho.",
-        "Explicitar o limite transacional, a unicidade de sale_id e a estratégia para concorrência. Testar duas vendas simultâneas e duas entregas do mesmo evento; não presumir uma falha real apenas a partir do recorte de código."
-      ],
-      [
-        "Alta",
-        "p. 10, seção 3.3, Quadro 2; p. 11, Código 2",
-        "O quadro de movimentos lista occurred_at, enquanto o código utiliza event_id, product_code e note; a estrutura completa não está demonstrada.",
-        "Apresentar esquema relacional ou DDL com chaves, relacionamentos e restrições, reconciliando o quadro com a implementação. Mostrar como o histórico permite reconstruir o saldo."
-      ],
-      [
-        "Alta",
-        "pp. 6 e 13–14; objetivos, atendimento aos objetivos e conclusão",
-        "O objetivo geral menciona o fluxo demonstrativo, mas a seção 4.2 o considera parcialmente atendido junto da consulta de ofertas pendente.",
-        "Montar uma matriz objetivo–requisito–teste–situação. Separar o núcleo efetivamente entregue da consulta externa planejada e justificar o atendimento parcial com critérios explícitos."
-      ],
-      [
-        "Média",
-        "pp. 8–9, capítulo 2; p. 16, referências",
-        "A fundamentação apoia tecnologias e estoque, mas não compara sistemas ou pesquisas de controle de estoque semelhantes.",
-        "Acrescentar trabalhos relacionados e comparar unidade de venda, estoque por local, integração, rastreabilidade e limitações, esclarecendo a contribuição específica do protótipo."
-      ],
-      [
-        "Média",
-        "pp. 9–10, seções 2.5 e 3.1–3.3",
-        "O domínio refrigerado é representado principalmente pelo local; não há lote, validade, temperatura ou perdas.",
-        "Justificar por que o recorte de unidade e localização resolve a parcela escolhida do problema. Discutir lote, validade e perdas como limitações do domínio, sem apresentar sensores como funcionalidade entregue."
-      ],
-      [
-        "Média",
-        "pp. 11–12 e 17; comunicação com PDV",
-        "Os exemplos cobrem uma venda positiva, mas não descrevem contratos de erro, estorno ou reenvio com payload diferente.",
-        "Documentar códigos de resposta, validação, cancelamento e semântica da chave de idempotência. Incluir exemplos reproduzíveis e instruções para obter e executar o protótipo."
-      ],
-      [
-        "Baixa",
-        "pp. 11 e 14–15; Código 2 e conclusão",
-        "O Código 2 exibe literalmente ‘&lt;’ no PDF; a conclusão termina com ‘campo.’ isolado na p. 15; a figura da placa futura pouco sustenta a avaliação atual.",
-        "Corrigir o operador para um trecho de código executável e ajustar a composição. Reservar a ilustração de hardware a uma discussão que explique sua contribuição. Priorizar capturas do protótipo e resultados de testes."
-      ]
-    ],
-    "perguntas": [
-      "Como provar que uma transferência mantém o estoque total e uma venda duplicada só produz uma baixa?",
-      "Que evidência concreta permite considerar o protótipo funcional além da inspeção de código e interface?"
-    ],
-    "nota_tecnica": 5.5,
-    "nota_final": 5.9,
-    "ajuste": 0.4,
-    "arquivo": "Nathali_Lima_TCC_ColdStock.pdf",
-    "sha256": "b7ac414fc68401a576996889973841cc7962f496f4fe7b77d7a4fde6105cab8b"
-  },
-  {
-    "id": "Kayky",
-    "ra": "F3511B8",
-    "aluno": "Kayky Azevedo da Rocha",
-    "titulo": "Sistema de recomendação educacional inteligente com inteligência artificial explicável (XAI) para estudantes",
-    "pontos": [
-      0.9,
-      1.1,
-      1.0,
-      1.6,
-      1.65,
-      1.05
-    ],
-    "meritos": "Compara seis abordagens, apresenta ablação, partida a frio, repetição com sementes e verificações de explicabilidade. Reconhece dados sintéticos, ausência de usuários reais e a limitação do conceito de estilos de aprendizagem.",
-    "avaliacao": "Protótipo com avaliação quantitativa mais desenvolvida que uma simples demonstração de telas. Entretanto, o gerador sintético e a comparação entre modelos precisam de maior transparência, e parte das conclusões sobre explicabilidade e benefício pedagógico excede os testes. A redação e a consistência entre planejamento e execução exigem revisão ampla.",
-    "apontamentos": [
-      [
-        "Alta",
-        "p. 16, seção 3.1",
-        "As 48.000 interações são divididas em 80%/20%, mas o agrupamento da divisão e o cálculo da popularidade não são detalhados.",
-        "Informar se o particionamento ocorre por interação, aluno ou tempo; calcular atributos agregados somente no treino. Publicar o gerador, sementes e regras probabilísticas para examinar possível vazamento e circularidade."
-      ],
-      [
-        "Alta",
-        "pp. 21–22, seções 3.3–3.4",
-        "Os modelos de referência ficam próximos do acaso e o texto explica que não usam nota e ajuste de nível, atributos presentes no gerador e no SREI.",
-        "Comparar também abordagens com acesso ao mesmo conjunto de informações e descrever ajuste de hiperparâmetros. Relatar o ganho sobre regressão logística e seu tamanho de efeito, além do valor-p."
-      ],
-      [
-        "Alta",
-        "pp. 23–24, seção 3.5",
-        "A propriedade de eficiência de Shapley e a concordância com LIME são usadas para afirmar implementação correta e explicações fiéis.",
-        "Tratar a eficiência como teste de consistência, sem tomá-la como prova suficiente de correção, estabilidade ou compreensão humana. Validar contra implementação de referência, variar amostras de fundo e medir fidelidade local e estabilidade separadamente."
-      ],
-      [
-        "Alta",
-        "pp. 5, 25 e 27; resumo, discussão e conclusão",
-        "O texto associa os resultados à confiança e aprendizagem equitativa; não houve participantes reais.",
-        "Restringir as conclusões a desempenho e diferenças entre grupos na simulação. Corrigir a frase da seção 4.2 que sugere satisfação e efeito na aprendizagem já verificados, em conflito com o quadro e as limitações."
-      ],
-      [
-        "Média",
-        "p. 11, seção 1.5",
-        "A revisão é chamada de sistemática, mas são informadas apenas as bases.",
-        "Apresentar estratégia de busca, datas, elegibilidade, seleção e síntese, ou designá-la como revisão narrativa. Uniformizar os tempos verbais para relatar o que efetivamente foi realizado."
-      ],
-      [
-        "Média",
-        "p. 15, seção 2.1.5; pp. 16 e 25",
-        "A fundamentação prevê React/PostgreSQL, enquanto os resultados usam HTML/JavaScript/SQLite; aparece ‘Metadata’ como criadora do React.",
-        "Reescrever a descrição tecnológica em função da arquitetura entregue, explicar decisões e corrigir nomes próprios. Não é necessário migrar a stack apenas para corresponder ao planejamento inicial."
-      ],
-      [
-        "Média",
-        "pp. 16 e 26; atributos e limitações",
-        "O gerador recompensa compatibilidade com categorias de estilo de aprendizagem, que o próprio texto reconhece como questionadas.",
-        "Distinguir preferência declarada de eficácia pedagógica; testar a ablação desse atributo e explicitar que recuperar a regra do gerador não valida a hipótese educacional."
-      ],
-      [
-        "Média",
-        "pp. 8–10, 16, 21 e 23–25",
-        "Há expressões como ‘a SREI reinou’, referência indefinida a ‘NEURO’ e remissões à Tabela 2 onde o conteúdo está na Tabela 3.",
-        "Revisar a linguagem acadêmica, listar exatamente os oito atributos, definir todas as siglas e corrigir remissões, títulos e elementos de modelo da p. 3. Incluir localização do script build_results.py mencionado na p. 16."
-      ]
-    ],
-    "perguntas": [
-      "Quanto do ganho desaparece quando todos os modelos recebem os mesmos atributos do aluno?",
-      "Como você distingue fidelidade matemática da explicação de compreensão por professores e alunos?"
-    ],
-    "nota_tecnica": 7.3,
-    "nota_final": 7.7,
-    "ajuste": 0.4,
-    "arquivo": "Kayky _Azevedo da Rocha_TCC_SREI_Kayky_azevedo da Rocha_F3511B8.pdf",
-    "sha256": "6c02506ed742c4678fb6ecab2664d4e806102ea602da24bdcdef3e8494cc434a"
-  },
-  {
-    "id": "Mateus",
-    "ra": "N0479B4",
-    "aluno": "Mateus Honório dos Santos",
-    "titulo": "Desenvolvimento de uma plataforma digital para apoio à criação de novos negócios — Educa+",
-    "pontos": [
-      0.95,
-      1.3,
-      1.15,
-      1.7,
-      1.5,
-      1.4
-    ],
-    "meritos": "Boa ligação entre necessidade, decisão de projeto e teste. Os cálculos de margem são verificáveis e independentes da IA; o texto registra falhas, correções e diferenças entre navegador, emulador e aparelho físico. A fundamentação é articulada com o produto e as limitações são explícitas.",
-    "avaliacao": "Trabalho consistente de engenharia de software aplicada, com redação clara e testes concretos do fluxo. A contribuição é demonstrada no nível funcional; o benefício formativo ainda é uma hipótese. Para maior maturidade acadêmica, faltam protocolo de testes consolidado, reprodutibilidade da IA e avaliação sistemática das fronteiras de segurança e sincronização.",
-    "apontamentos": [
-      [
-        "Alta",
-        "pp. 13–14 e 25–27; metodologia e resultados",
-        "Os testes são descritos em narrativa e no Quadro 2, com versões e ambientes diferentes.",
-        "Consolidar uma matriz de casos com identificador, versão, ambiente, entrada, resultado esperado, observado e evidência. Informar o total executado e a cobertura por requisito, preservando a distinção entre os três testes Android e os roteiros de navegador."
-      ],
-      [
-        "Alta",
-        "p. 18, seção 3.1; p. 25",
-        "Há sincronização com revisão e detecção de conflito, mas os resultados não apresentam um conflito entre dois aparelhos.",
-        "Testar alteração concorrente, envio repetido, interrupção de rede e recuperação após falha. Documentar a política de resolução e a prevenção de pontuação duplicada com evidência de execução."
-      ],
-      [
-        "Alta",
-        "pp. 16, 24 e 27; assistente e negociação",
-        "A reação do Gemini foi verificada em duas etapas, mas não há avaliação própria de qualidade das respostas.",
-        "Registrar modelo/versão, instruções, parâmetros e exemplos de saída. Avaliar um conjunto de negociações e dúvidas com critérios de correção, pertinência e coerência com os cálculos determinísticos."
-      ],
-      [
-        "Média",
-        "p. 18, seção 3.1; p. 26, seção 4.3",
-        "O texto explica a restrição da ponte WebView e a chave no servidor; a verificação de acesso mostra HTTP 401 em uma rota.",
-        "Apresentar testes de isolamento entre contas, expiração de sessão, autorização dos registros privados e exposição da ponte a conteúdo externo. O 401 isolado não valida todo o controle de acesso."
-      ],
-      [
-        "Média",
-        "pp. 22 e 26; simulador",
-        "São demonstrados cenários financeiros e margens não positivas.",
-        "Acrescentar casos de arredondamento de centavos, taxa nula, entradas inválidas, limites de quantidade e precisão numérica; registrar os valores esperados e a regra de arredondamento."
-      ],
-      [
-        "Média",
-        "pp. 27–28 e 31; limites, conclusão e Apêndice A",
-        "O roteiro com empreendedores é proposto para o futuro; a conclusão desenvolve a pergunta educacional em aberto.",
-        "Manter a distinção entre validação do software e aprendizagem. Na conclusão, acrescentar uma síntese objetiva de atendimento aos quatro objetivos; para o estudo futuro, definir participantes e critérios de análise antes da aplicação."
-      ],
-      [
-        "Baixa",
-        "pp. 13 e 17; revisão narrativa e trabalhos relacionados",
-        "Há boa discussão de dois projetos próximos, mas o procedimento de seleção da revisão não é descrito.",
-        "Registrar bases, termos, período e critérios usados na revisão narrativa; acrescentar comparação sintética entre público, recurso, avaliação e contribuição do Educa+."
-      ]
-    ],
-    "perguntas": [
-      "Como um teste com dois dispositivos comprovaria a resolução de conflitos e a idempotência do progresso?",
-      "Que evidência distinguiria um empreendedor que compreendeu a margem de outro que apenas repetiu o valor da tela?"
-    ],
-    "nota_tecnica": 8.0,
-    "nota_final": 8.4,
-    "ajuste": 0.4,
-    "arquivo": "TCC_MateusHonorio.pdf",
-    "sha256": "b9f57ef4eb1e7aa75a459c4ddc429d751a5eb5cabf882d68a37ade456e3bbd19"
+    "sha256": "3445f774afbf0266ab26574a700144330823a76c2d2f882ae820b2590c4d0623",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Clara",
-    "ra": "G759826",
     "aluno": "Clara Chavarette Zanetti",
     "titulo": "Desenvolvimento de um aplicativo móvel para identificação de interesses digitais e recomendação de atividades — Fênix Focus",
     "pontos": [
@@ -363,14 +143,14 @@
       "Qual é a taxa de acerto real das classificações e como você a separa da taxa de respostas conclusivas?"
     ],
     "nota_tecnica": 6.6,
-    "nota_final": 7.0,
-    "ajuste": 0.4,
+    "nota_final": 7.1,
+    "ajuste": 0.5,
     "arquivo": "Clara_Zanetti_TCC Clara Zanetti - CC Unip 1.pdf",
-    "sha256": "f3dd711134ae04ea84a0639f2e2ee5ec752918bc19aaa066544b7a7ce30f212f"
+    "sha256": "f3dd711134ae04ea84a0639f2e2ee5ec752918bc19aaa066544b7a7ce30f212f",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Felipe",
-    "ra": "N065AH0",
     "aluno": "Felipe Cassimiro dos Santos",
     "titulo": "Avaliação comparativa de LLMs abertos e proprietários na classificação de doenças em plantas usando imagens e prompting avançado",
     "pontos": [
@@ -438,14 +218,98 @@
       "Como concluir a avaliação C1–C4 sem favorecer um modelo por usar um procedimento de pontuação diferente?"
     ],
     "nota_tecnica": 7.2,
-    "nota_final": 7.6,
-    "ajuste": 0.4,
+    "nota_final": 7.7,
+    "ajuste": 0.5,
     "arquivo": "Felipe _Santos_Model_TCC_Felipe_Cassimiro_dos_Santos.pdf",
-    "sha256": "2bb3213d12dd980c99a28d2e703b7e3c7c06e5eb5d844d8ded2dfbec463644e2"
+    "sha256": "2bb3213d12dd980c99a28d2e703b7e3c7c06e5eb5d844d8ded2dfbec463644e2",
+    "data_avaliacao": "2026-12-06"
+  },
+  {
+    "id": "Gabriel",
+    "aluno": "Gabriel Mossarelli Mofatto",
+    "titulo": "DaltoQuest: plataforma web gamificada para triagem precoce e conscientização sobre discromatopsias congênitas baseada em modelagem psicofísica de cores",
+    "pontos": [
+      0.9,
+      1.1,
+      0.75,
+      1.55,
+      0.9,
+      1.2
+    ],
+    "data_avaliacao": "2026-12-08",
+    "meritos": "Problema relevante de inclusão e educação visual, com recorte infantil explícito. A proposta reúne pranchas dinâmicas, formas não numéricas, comparação de cores, navegação por mascote, simulador, histórico e PDF. O trabalho apresenta fundamentos de colorimetria, capturas da aplicação, sete verificações funcionais e um retorno qualitativo de participante com diagnóstico prévio. Reconhece que a plataforma não substitui o exame oftalmológico.",
+    "avaliacao": "O DaltoQuest constitui uma proposta pertinente e uma demonstração funcional promissora, sobretudo para conscientização. Entretanto, o texto transforma consistência de simulação e aprovação subjetiva de um participante em confirmação de fidelidade perceptual, eficácia de triagem e adequação infantil. As paletas não têm especificação suficiente para reproduzir os cálculos, os limiares do relatório não foram validados e faltam dados observacionais por tarefa. A nota reconhece a integração e a fundamentação, mas a validação apresentada ainda não sustenta o objetivo de triagem precoce no alcance afirmado. A limitação não é simplesmente a ausência de implantação clínica: é a diferença entre as evidências disponíveis e as conclusões de eficácia.",
+    "apontamentos": [
+      [
+        "Alta",
+        "§§0127–0134; §§0458–0468; §§0520–0524 — metodologia, seção 4.3 e conclusão",
+        "O único participante é descrito como previamente diagnosticado, mas não se informam tipo de deficiência, faixa etária, protocolo, respostas, acertos ou comparação com exame de referência. O depoimento expressa satisfação e interesse; não registra que a plataforma identificou corretamente sua condição. Mesmo assim, o texto o usa para corroborar eficácia da calibração e considera todos os objetivos plenamente atingidos.",
+        "Apresentar o protocolo, as condições de realização, os registros por rodada e o consentimento aplicável, preservando a identidade. Separar satisfação, funcionamento, correspondência com referência clínica e intenção de procurar atendimento. Restringir as conclusões atuais à demonstração técnica e à opinião desse participante; planejar avaliação independente com casos e controles, por tipo de deficiência, antes de estimar sensibilidade e especificidade. O NEI descreve a avaliação profissional como referência para verificar a deficiência, não o depoimento de aprovação de um jogo.",
+        "color_testing"
+      ],
+      [
+        "Alta",
+        "§§0177–0181; §§0278–0279; §§0376–0451 — colorimetria e Quadro 05",
+        "O Quadro 05 fornece nomes como Rosa-Salmão e Verde-Sálvia e distâncias com duas casas decimais, mas não apresenta coordenadas RGB/XYZ/LMS/Lab, matrizes efetivamente usadas, código ou arquivos da auditoria. Os valores simulados inferiores a 0,60 são tratados como prova de indistinção humana. A própria conclusão reconhece monitores sem calibração instrumental.",
+        "Publicar coordenadas numéricas, iluminante, observador, funções de transferência, matrizes, tratamento de gamut e script de cálculo com versões. Distinguir calibração numérica sob um modelo de caracterização física da tela e de discriminação medida em pessoas; o limiar de Delta E adotado não deve funcionar como garantia universal. Validar também as variações de brilho, texturas e antialiasing das pranchas completas, e não apenas pares-base. Informar dispositivos e condições reais de exibição.",
+        "machado"
+      ],
+      [
+        "Alta",
+        "§0117; §§0178, 0278 e 0300; §§0409–0419 — alcance dos modelos e tritanopia",
+        "A fundamentação e a seleção das três paletas são atribuídas genericamente a Viénot, Brettel e Mollon (1999), inclusive no eixo tritan. O artigo de 1999 trata de mapas para protanopes e deuteranopes; citar o modelo sem identificar a implementação específica não justifica automaticamente a extensão tritan. As pranchas próprias para os três eixos também recebem o nome Ishihara.",
+        "Identificar qual modelo, matriz e referência sustentam cada eixo, distinguindo o método de 1999, Brettel et al. (1997) e Machado et al. (2009). Nomear as pranchas geradas como inspiradas em testes pseudoisocromáticos, sem pressupor equivalência a um instrumento clínico padronizado. Validar separadamente protan, deutan e tritan e explicitar o alcance para dicromacia e tricromacia anômala.",
+        "vienot"
+      ],
+      [
+        "Alta",
+        "§0260; §0290; §§0368–0369 — composição das sessões e classificação do relatório",
+        "O relatório adota 100%, 60%–99% e abaixo de 60% como faixas orientativas, sem estudo que justifique esses cortes. Uma sessão tem cinco rodadas, sendo uma de controle, mas não se esclarece se essa rodada entra no percentual ou como sua falha afeta a validade. Em cinco itens igualmente ponderados, a pontuação varia em passos de 20 pontos percentuais.",
+        "Explicitar denominador, tratamento da rodada de controle, respostas ausentes, tentativas e regras por modalidade. Documentar a fundamentação dos cortes e medir sua sensibilidade/especificidade em comparação independente antes de associá-los a encaminhamento ou tranquilização. Enquanto isso, apresentar resultados descritivos e informar que um acerto total não exclui deficiência. Testar exatamente os limites e as mensagens geradas no PDF. Não fundir o resultado de um enigma narrativo com o de uma tarefa de discriminação cromática."
+      ],
+      [
+        "Alta",
+        "§0269; §§0279–0291; §§0296–0297; §0367 — simulador, estímulos e tempo de resposta",
+        "O simulador permanece acessível durante as atividades e altera pranchas e alternativas; o texto não descreve uma condição de triagem com filtro bloqueado ou identificável no registro. O tempo da resposta inclui deslocamento do mascote, permanência de 500 ms e confirmação. Aleatorização e confirmação são descritas como se impedissem memorização e eliminassem impulsividade.",
+        "Separar explicitamente sessão educativa com simulação de sessão de coleta sem alteração dos estímulos; registrar ou invalidar mudanças de filtro, intensidade e configurações relevantes. Definir início/fim da medição e separar observação visual, decisão e execução motora. Verificar se som e feedback revelam respostas em repetições. Avaliar empiricamente a redução dos erros; sorteio e dwell time são mecanismos de projeto, não garantias de ausência de viés."
+      ],
+      [
+        "Alta",
+        "§§0111, 0120, 0183–0185 e 0295–0297; §§0454 e 0476–0517 — público infantil e testes funcionais",
+        "O público inclui crianças de 4 a 10 anos, mas não há avaliação infantil documentada. Os sete itens do Quadro 06 registram resultado esperado e situação Aprovado, sem condições completas, medição observada ou localização dos registros. A acessibilidade WCAG e a redução de ansiedade também são afirmadas sem avaliação correspondente.",
+        "Documentar casos com versão, navegador, aparelho, entrada, resultado observado e evidência; incluir falhas de armazenamento, interrupção e exportação, além dos caminhos positivos. Avaliar tarefas com o público-alvo sob protocolo e autorizações aplicáveis, medindo compreensão, conclusão, erros e ajuda do mediador. Verificar navegação por teclado, foco e alternativas aos sons, relatando quais critérios de acessibilidade foram testados. Não concluir adequação infantil pela mera presença de formas geométricas ou pelo retorno de um participante sem faixa etária informada."
+      ],
+      [
+        "Média",
+        "§§0187–0191; §§0305–0365; §§0456 e 0522 — Caminho do Imperador",
+        "A lógica de portas é associada a uma prova genética de linhagem e a uma inversão perceptual rigorosa. Porém, acertar o caminho depende também de compreender instruções e conhecer a narrativa; uma pessoa tricromata pode escolher a porta azul na primeira sala. A iluminação espectral filtrada é invocada sem modelo explícito da sua reprodução na tela.",
+        "Apresentar o módulo como recurso narrativo de conscientização, com fronteira clara em relação à triagem e à inferência de herança. Especificar cores e transformações realmente aplicadas e distinguir a situação ficcional de iluminação do estímulo emitido pelo monitor. Avaliar compreensão e empatia por instrumento próprio; sucesso no enigma não identifica fenótipo nem parentesco."
+      ],
+      [
+        "Média",
+        "§§0133, 0240, 0282 e 0369; capítulo 3 e Quadro 06 — implementação e persistência",
+        "O capítulo descreve a experiência e a publicação na Vercel, mas não identifica suficientemente linguagens, bibliotecas, arquitetura de renderização, revisão de código, sementes ou mecanismo do histórico/PDF. A privacidade é associada à ausência de cadastro e de envio obrigatório de dados pessoais.",
+        "Acrescentar arquitetura, responsabilidades, versões, repositório ou pacote final e instruções para reproduzir gerador, simulador e relatório. Registrar identificador da prancha e semente para repetir uma sessão. Descrever chaves locais, retenção, exclusão e comportamento em dispositivo compartilhado; identificar eventuais fluxos de terceiros sem presumir que existam. A hospedagem e as capturas evidenciam a apresentação, mas não substituem documentação técnica verificável."
+      ],
+      [
+        "Média",
+        "§§0105, 0124 e 0193–0236; §§0526–0551; sumário e ordem das figuras",
+        "A comparação com Albano e Almeida, Suárez et al. e Francisco, Silva e Costa apresenta funcionalidades e resultados específicos, mas as entradas não fornecem DOI ou endereço para conferir os registros. A prevalência de 8%/0,5% é generalizada mundialmente sem recorte populacional. O sumário anuncia a seção 3.7, ausente no corpo extraído; a Figura 4 é chamada antes da Figura 3.",
+        "Conferir autoria, título, veículo, páginas e identificadores dos trabalhos relacionados e associar cada afirmação comparativa à fonte, sem tratar ausência de descrição como ausência de recurso. Explicitar população e alcance dos dados epidemiológicos e fundamentar a afirmação sobre uma turma de trinta alunos com sua composição e um cálculo probabilístico. Inserir a seção de implantação ou corrigir o sumário, ordenar remissões e reduzir expressões como garante, elimina, confirma fidelidade e plenamente atingidos quando faltam evidências correspondentes."
+      ]
+    ],
+    "perguntas": [
+      "Quais coordenadas, matrizes e arquivos permitem reproduzir o Quadro 05, e o que distingue Delta E calculado no simulador de discriminação efetivamente medida em uma criança?",
+      "Como foram definidos os cortes de 60% e 100%, como a rodada de controle entra no resultado e que dados demonstram que o relatório distingue participantes com e sem deficiência de visão de cores?"
+    ],
+    "arquivo": "Gabriel_Mofatto_TCC_DaltoQuest 1.docx",
+    "sha256": "f3ba12bd320740454818a94b213a6d2ea2e51ec00603f22ae8d818f80537f3a0",
+    "nota_tecnica": 6.4,
+    "nota_final": 6.9,
+    "ajuste": 0.5
   },
   {
     "id": "Guilherme",
-    "ra": "G8354H0",
     "aluno": "Guilherme Gouvêa Marrafon",
     "titulo": "Desenvolvimento de sistema de monitoramento metabólico e predição glicêmica baseado em dados de sensores CGM",
     "pontos": [
@@ -514,14 +378,14 @@
       "Como comprovar que o personalizador só aprende com alvos já disponíveis antes de cada previsão?"
     ],
     "nota_tecnica": 7.1,
-    "nota_final": 7.5,
-    "ajuste": 0.4,
+    "nota_final": 7.6,
+    "ajuste": 0.5,
     "arquivo": "Guilherme_Gouvêa Marrafon_TCC_DESENVOLVIMENTO_DE_SISTEMA_METABOLICO 2.pdf",
-    "sha256": "b685ccba12618d239d11e11bd015cc77548a2d59614de9666dd1d53877f3d0d6"
+    "sha256": "b685ccba12618d239d11e11bd015cc77548a2d59614de9666dd1d53877f3d0d6",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Iago",
-    "ra": "G792548",
     "aluno": "Iago Pedreira Traldi",
     "titulo": "Desenvolvimento de um aplicativo de apoio à execução de checklists aeronáuticos com interação por voz e inteligência artificial local — IA-Copilot",
     "pontos": [
@@ -589,14 +453,89 @@
       "Qual taxa de falsa confirmação você observa quando avalia áudio real em vez de apenas frases já transcritas?"
     ],
     "nota_tecnica": 7.0,
-    "nota_final": 7.4,
-    "ajuste": 0.4,
+    "nota_final": 7.5,
+    "ajuste": 0.5,
     "arquivo": "Iago_Traldi_TCC_IA_COPILOT2.0.docx",
-    "sha256": "b3974d105f5aef2b8863599f5f92832690ae09d9290f5e3ceb5850adf519cc3c"
+    "sha256": "b3974d105f5aef2b8863599f5f92832690ae09d9290f5e3ceb5850adf519cc3c",
+    "data_avaliacao": "2026-12-06"
+  },
+  {
+    "id": "isaac",
+    "aluno": "Isaac Vinícius de Carvalho Amorim",
+    "titulo": "TradeOn: desenvolvimento e avaliação experimental de um sistema automatizado para análise do mercado de criptomoedas",
+    "pontos": [
+      0.95,
+      1.35,
+      1.2,
+      1.75,
+      1.8,
+      1.35
+    ],
+    "meritos": "Forte maturidade na apresentação de resultados negativos, custos, sobreajuste e vieses. Distingue sinais de episódios, escore de probabilidade e resultado histórico de validação prospectiva. Corrige erros anteriores de forma rastreável, compara famílias de estratégias e mantém a conclusão fora da amostra como inconclusiva.",
+    "avaliacao": "Trabalho entre os mais sólidos em raciocínio experimental, com contribuição metodológica clara e fundamentação pertinente. A robustez ainda depende de acesso aos artefatos, cronologia verificável do pré-registro e correção das redenominações. Algumas expressões de retorno e inferência estatística precisam ser afinadas para evitar dar aos números um significado econômico maior do que o cálculo sustenta.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 33, seção 4.1; p. 36, Tabela 3",
+        "102,20% de custos resulta de 511 × 0,2%; −87,86% é apresentado como retorno acumulado líquido.",
+        "Esclarecer se os valores são soma de retornos por episódio ou retorno de carteira. Apresentar capital alocado, sobreposição, ponderação, composição e curva patrimonial; sem isso, a soma em pontos percentuais não equivale a uma perda percentual do patrimônio."
+      ],
+      [
+        "Alta",
+        "pp. 15, 31–35; pré-registro e forward",
+        "O snapshot tem identificação de setembro, dados até julho e agosto/setembro são chamados de prospectivos.",
+        "Apresentar commits datados de hipóteses e congelamento anteriores à observação dos meses avaliados, hashes e logs. Distinguir teste histórico separado de acompanhamento efetivamente prospectivo; o identificador do snapshot, isoladamente, não comprova nem refuta a cronologia."
+      ],
+      [
+        "Alta",
+        "pp. 25 e 40; qualidade dos dados",
+        "A base ainda contém redenominações não ajustadas, reconhecidas nas limitações.",
+        "Corrigir ou excluir eventos afetados com regra documentada e repetir estratégias, benchmarks e cortes de cauda. Comparar antes/depois; controlar sobrevivência não elimina distorções mecânicas dos preços."
+      ],
+      [
+        "Alta",
+        "p. 25; bitemporalidade",
+        "Instante de ingestão e consulta histórica são descritos como reconstrução exata da informação disponível em qualquer data.",
+        "Distinguir data de mercado, disponibilidade pública original e ingestão no banco. Documentar revisões da fonte, calendário de negociação, deslistagem e seleção de liquidez com informação disponível à época; bitemporalidade local não prova ausência de antecipação na fonte."
+      ],
+      [
+        "Média",
+        "pp. 20 e 31–35; procedimentos estatísticos",
+        "São citados Newey-West, bootstrap em blocos, PSR e múltiplas tentativas, sem todos os parâmetros e resultados de critérios.",
+        "Publicar defasagens, tamanho de bloco, repetições, benchmark, anualização, subperíodos e lista de tentativas. Mostrar o cumprimento de cada critério por estratégia e discutir seleção entre famílias; incluir as premissas de alfa e poder no cálculo de ‘248 anos’."
+      ],
+      [
+        "Média",
+        "pp. 34–35; carry e intervalo",
+        "A média de dois meses é comparada ao intervalo da média histórica, e margem/liquidação não foram modeladas.",
+        "Não interpretar o intervalo da média histórica como intervalo preditivo para dois meses. Completar contabilidade das duas pernas, financiamento, base e margem e demonstrar sensibilidade; manter a conclusão prospectiva indeterminada."
+      ],
+      [
+        "Média",
+        "pp. 26, 30 e 33–34; componente técnico e IA",
+        "O erro 1m/1M é corrigido em agosto; correlações por componente sustentam a explicação de que o motor destrói o ordenamento.",
+        "Separar versões e períodos antes/depois e acrescentar ablação com mesma amostra de decisões. Informar modelo, prompt, falhas e configuração da IA; neutralidade não distingue falta de capacidade de problema de integração."
+      ],
+      [
+        "Média",
+        "pp. 15–16, 25 e 31–40; reprodutibilidade",
+        "Há descrição de snapshots, protocolos e testes, mas a lista de referências não oferece um caminho explícito para todos os artefatos próprios.",
+        "Disponibilizar repositório/versionamento, manifesto e checksums, scripts e dados distribuíveis, ou instruções para reconstruí-los. Registrar horizonte e política de carteira por estratégia e harmonizar unidades na comparação; o resultado metodológico deve poder ser repetido por outro avaliador."
+      ]
+    ],
+    "perguntas": [
+      "−87,86% representa retorno de uma carteira implementável ou soma de retornos de episódios com capital e sobreposição diferentes?",
+      "Quais registros comprovam que as regras estavam congeladas antes de agosto e setembro e quais conclusões mudam ao corrigir redenominações?"
+    ],
+    "nota_tecnica": 8.4,
+    "nota_final": 8.9,
+    "ajuste": 0.5,
+    "arquivo": "isaac_Carvalho _TCC_TradeOn_v2.7.pdf",
+    "sha256": "bb6f6bfcbfbeddb8a07a0fd8f29a6c1e5d436322e1b8fb366e4a9bed932170af",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Jean",
-    "ra": "N070DJ1",
     "aluno": "Jean Franchesco Guzdinskas D’andrea",
     "titulo": "Sistema inteligente de controle financeiro pessoal com análise comportamental e recomendações personalizadas — Finanças Já",
     "pontos": [
@@ -664,14 +603,89 @@
       "Que diferença mensurável aparece nas recomendações quando o perfil comportamental é retirado do prompt?"
     ],
     "nota_tecnica": 7.2,
-    "nota_final": 7.6,
-    "ajuste": 0.4,
+    "nota_final": 7.7,
+    "ajuste": 0.5,
     "arquivo": "Jean _Franchesco_TCC_Jean.pdf",
-    "sha256": "1aa6d0dac020f6ae4f7aea8a3dcf86a74d508b6ca39b43e30e199c56e4a6ce5a"
+    "sha256": "1aa6d0dac020f6ae4f7aea8a3dcf86a74d508b6ca39b43e30e199c56e4a6ce5a",
+    "data_avaliacao": "2026-12-06"
+  },
+  {
+    "id": "Kayky",
+    "aluno": "Kayky Azevedo da Rocha",
+    "titulo": "Sistema de recomendação educacional inteligente com inteligência artificial explicável (XAI) para estudantes",
+    "pontos": [
+      0.9,
+      1.1,
+      1.0,
+      1.6,
+      1.65,
+      1.05
+    ],
+    "meritos": "Compara seis abordagens, apresenta ablação, partida a frio, repetição com sementes e verificações de explicabilidade. Reconhece dados sintéticos, ausência de usuários reais e a limitação do conceito de estilos de aprendizagem.",
+    "avaliacao": "Protótipo com avaliação quantitativa mais desenvolvida que uma simples demonstração de telas. Entretanto, o gerador sintético e a comparação entre modelos precisam de maior transparência, e parte das conclusões sobre explicabilidade e benefício pedagógico excede os testes. A redação e a consistência entre planejamento e execução exigem revisão ampla.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 16, seção 3.1",
+        "As 48.000 interações são divididas em 80%/20%, mas o agrupamento da divisão e o cálculo da popularidade não são detalhados.",
+        "Informar se o particionamento ocorre por interação, aluno ou tempo; calcular atributos agregados somente no treino. Publicar o gerador, sementes e regras probabilísticas para examinar possível vazamento e circularidade."
+      ],
+      [
+        "Alta",
+        "pp. 21–22, seções 3.3–3.4",
+        "Os modelos de referência ficam próximos do acaso e o texto explica que não usam nota e ajuste de nível, atributos presentes no gerador e no SREI.",
+        "Comparar também abordagens com acesso ao mesmo conjunto de informações e descrever ajuste de hiperparâmetros. Relatar o ganho sobre regressão logística e seu tamanho de efeito, além do valor-p."
+      ],
+      [
+        "Alta",
+        "pp. 23–24, seção 3.5",
+        "A propriedade de eficiência de Shapley e a concordância com LIME são usadas para afirmar implementação correta e explicações fiéis.",
+        "Tratar a eficiência como teste de consistência, sem tomá-la como prova suficiente de correção, estabilidade ou compreensão humana. Validar contra implementação de referência, variar amostras de fundo e medir fidelidade local e estabilidade separadamente."
+      ],
+      [
+        "Alta",
+        "pp. 5, 25 e 27; resumo, discussão e conclusão",
+        "O texto associa os resultados à confiança e aprendizagem equitativa; não houve participantes reais.",
+        "Restringir as conclusões a desempenho e diferenças entre grupos na simulação. Corrigir a frase da seção 4.2 que sugere satisfação e efeito na aprendizagem já verificados, em conflito com o quadro e as limitações."
+      ],
+      [
+        "Média",
+        "p. 11, seção 1.5",
+        "A revisão é chamada de sistemática, mas são informadas apenas as bases.",
+        "Apresentar estratégia de busca, datas, elegibilidade, seleção e síntese, ou designá-la como revisão narrativa. Uniformizar os tempos verbais para relatar o que efetivamente foi realizado."
+      ],
+      [
+        "Média",
+        "p. 15, seção 2.1.5; pp. 16 e 25",
+        "A fundamentação prevê React/PostgreSQL, enquanto os resultados usam HTML/JavaScript/SQLite; aparece ‘Metadata’ como criadora do React.",
+        "Reescrever a descrição tecnológica em função da arquitetura entregue, explicar decisões e corrigir nomes próprios. Não é necessário migrar a stack apenas para corresponder ao planejamento inicial."
+      ],
+      [
+        "Média",
+        "pp. 16 e 26; atributos e limitações",
+        "O gerador recompensa compatibilidade com categorias de estilo de aprendizagem, que o próprio texto reconhece como questionadas.",
+        "Distinguir preferência declarada de eficácia pedagógica; testar a ablação desse atributo e explicitar que recuperar a regra do gerador não valida a hipótese educacional."
+      ],
+      [
+        "Média",
+        "pp. 8–10, 16, 21 e 23–25",
+        "Há expressões como ‘a SREI reinou’, referência indefinida a ‘NEURO’ e remissões à Tabela 2 onde o conteúdo está na Tabela 3.",
+        "Revisar a linguagem acadêmica, listar exatamente os oito atributos, definir todas as siglas e corrigir remissões, títulos e elementos de modelo da p. 3. Incluir localização do script build_results.py mencionado na p. 16."
+      ]
+    ],
+    "perguntas": [
+      "Quanto do ganho desaparece quando todos os modelos recebem os mesmos atributos do aluno?",
+      "Como você distingue fidelidade matemática da explicação de compreensão por professores e alunos?"
+    ],
+    "nota_tecnica": 7.3,
+    "nota_final": 7.8,
+    "ajuste": 0.5,
+    "arquivo": "Kayky _Azevedo da Rocha_TCC_SREI_Kayky_azevedo da Rocha_F3511B8.pdf",
+    "sha256": "6c02506ed742c4678fb6ecab2664d4e806102ea602da24bdcdef3e8494cc434a",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Leonardo",
-    "ra": "N092394",
     "aluno": "Leonardo Testa de Miranda",
     "titulo": "SelfHosted: plataforma educacional para introdução à hospedagem própria de serviços",
     "pontos": [
@@ -739,14 +753,14 @@
       "Como avaliar retenção e autonomia sem confundir familiaridade com as perguntas e aprendizagem transferível?"
     ],
     "nota_tecnica": 8.3,
-    "nota_final": 8.7,
-    "ajuste": 0.4,
+    "nota_final": 8.8,
+    "ajuste": 0.5,
     "arquivo": "Leonardo_Testa De Miranda_TCC_Selfhosted.docx",
-    "sha256": "a5e4720f006f02c33d3a5b01fd71db9274b85cb3503f2d2ec73cbdf55051de5a"
+    "sha256": "a5e4720f006f02c33d3a5b01fd71db9274b85cb3503f2d2ec73cbdf55051de5a",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Lucas",
-    "ra": "N248076",
     "aluno": "Lucas Juny Murad",
     "titulo": "Inclusão digital e promoção da saúde: desenvolvimento de um aplicativo para idosos em academias",
     "pontos": [
@@ -814,14 +828,83 @@
       "Quais resultados permanecem quando o sucesso sem ajuda usa como denominador todos os participantes de cada grupo?"
     ],
     "nota_tecnica": 7.2,
-    "nota_final": 7.6,
-    "ajuste": 0.4,
+    "nota_final": 7.7,
+    "ajuste": 0.5,
     "arquivo": "Lucas_Juny Murad_TCC Final - Lucas Juny Murad.pdf",
-    "sha256": "aefb089673314ad90c99a292d3c6a8aa2943bd92659ae9fbc78ea4a9e5f4f96c"
+    "sha256": "aefb089673314ad90c99a292d3c6a8aa2943bd92659ae9fbc78ea4a9e5f4f96c",
+    "data_avaliacao": "2026-12-06"
+  },
+  {
+    "id": "Mateus",
+    "aluno": "Mateus Honório dos Santos",
+    "titulo": "Desenvolvimento de uma plataforma digital para apoio à criação de novos negócios — Educa+",
+    "pontos": [
+      0.95,
+      1.3,
+      1.15,
+      1.7,
+      1.5,
+      1.4
+    ],
+    "meritos": "Boa ligação entre necessidade, decisão de projeto e teste. Os cálculos de margem são verificáveis e independentes da IA; o texto registra falhas, correções e diferenças entre navegador, emulador e aparelho físico. A fundamentação é articulada com o produto e as limitações são explícitas.",
+    "avaliacao": "Trabalho consistente de engenharia de software aplicada, com redação clara e testes concretos do fluxo. A contribuição é demonstrada no nível funcional; o benefício formativo ainda é uma hipótese. Para maior maturidade acadêmica, faltam protocolo de testes consolidado, reprodutibilidade da IA e avaliação sistemática das fronteiras de segurança e sincronização.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 13–14 e 25–27; metodologia e resultados",
+        "Os testes são descritos em narrativa e no Quadro 2, com versões e ambientes diferentes.",
+        "Consolidar uma matriz de casos com identificador, versão, ambiente, entrada, resultado esperado, observado e evidência. Informar o total executado e a cobertura por requisito, preservando a distinção entre os três testes Android e os roteiros de navegador."
+      ],
+      [
+        "Alta",
+        "p. 18, seção 3.1; p. 25",
+        "Há sincronização com revisão e detecção de conflito, mas os resultados não apresentam um conflito entre dois aparelhos.",
+        "Testar alteração concorrente, envio repetido, interrupção de rede e recuperação após falha. Documentar a política de resolução e a prevenção de pontuação duplicada com evidência de execução."
+      ],
+      [
+        "Alta",
+        "pp. 16, 24 e 27; assistente e negociação",
+        "A reação do Gemini foi verificada em duas etapas, mas não há avaliação própria de qualidade das respostas.",
+        "Registrar modelo/versão, instruções, parâmetros e exemplos de saída. Avaliar um conjunto de negociações e dúvidas com critérios de correção, pertinência e coerência com os cálculos determinísticos."
+      ],
+      [
+        "Média",
+        "p. 18, seção 3.1; p. 26, seção 4.3",
+        "O texto explica a restrição da ponte WebView e a chave no servidor; a verificação de acesso mostra HTTP 401 em uma rota.",
+        "Apresentar testes de isolamento entre contas, expiração de sessão, autorização dos registros privados e exposição da ponte a conteúdo externo. O 401 isolado não valida todo o controle de acesso."
+      ],
+      [
+        "Média",
+        "pp. 22 e 26; simulador",
+        "São demonstrados cenários financeiros e margens não positivas.",
+        "Acrescentar casos de arredondamento de centavos, taxa nula, entradas inválidas, limites de quantidade e precisão numérica; registrar os valores esperados e a regra de arredondamento."
+      ],
+      [
+        "Média",
+        "pp. 27–28 e 31; limites, conclusão e Apêndice A",
+        "O roteiro com empreendedores é proposto para o futuro; a conclusão desenvolve a pergunta educacional em aberto.",
+        "Manter a distinção entre validação do software e aprendizagem. Na conclusão, acrescentar uma síntese objetiva de atendimento aos quatro objetivos; para o estudo futuro, definir participantes e critérios de análise antes da aplicação."
+      ],
+      [
+        "Baixa",
+        "pp. 13 e 17; revisão narrativa e trabalhos relacionados",
+        "Há boa discussão de dois projetos próximos, mas o procedimento de seleção da revisão não é descrito.",
+        "Registrar bases, termos, período e critérios usados na revisão narrativa; acrescentar comparação sintética entre público, recurso, avaliação e contribuição do Educa+."
+      ]
+    ],
+    "perguntas": [
+      "Como um teste com dois dispositivos comprovaria a resolução de conflitos e a idempotência do progresso?",
+      "Que evidência distinguiria um empreendedor que compreendeu a margem de outro que apenas repetiu o valor da tela?"
+    ],
+    "nota_tecnica": 8.0,
+    "nota_final": 8.5,
+    "ajuste": 0.5,
+    "arquivo": "TCC_MateusHonorio.pdf",
+    "sha256": "b9f57ef4eb1e7aa75a459c4ddc429d751a5eb5cabf882d68a37ade456e3bbd19",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Murilo",
-    "ra": "G76BHE4",
     "aluno": "Murilo Cesar Zerbato Aleixo",
     "titulo": "Sistema inteligente de avaliação e gestão do conhecimento operacional com suporte de inteligência artificial — CapacitaCorp",
     "pontos": [
@@ -890,14 +973,89 @@
       "Como demonstrar que a recuperação vetorial melhora a correção em relação ao contexto integral dos quatro documentos?"
     ],
     "nota_tecnica": 7.8,
-    "nota_final": 8.2,
-    "ajuste": 0.4,
+    "nota_final": 8.3,
+    "ajuste": 0.5,
     "arquivo": "Murilo_Aleixo_SIAGCOSIA.pdf",
-    "sha256": "7d9dfb3c7653a87330a44e07c7d60058b7aff42630bca5ac8bc8ea8706466b79"
+    "sha256": "7d9dfb3c7653a87330a44e07c7d60058b7aff42630bca5ac8bc8ea8706466b79",
+    "data_avaliacao": "2026-12-06"
+  },
+  {
+    "id": "Nathali",
+    "aluno": "Nathali Vitoria Santos de Lima",
+    "titulo": "ColdStock: sistema web para controle de estoque de produtos refrigerados",
+    "pontos": [
+      0.9,
+      0.8,
+      0.8,
+      1.4,
+      0.5,
+      1.1
+    ],
+    "meritos": "Problema operacional delimitado; distingue entrada, transferência e venda; considera unidade-base, transação e deduplicação. O texto declara com clareza os dados sintéticos, as funções pendentes e a ausência de comprovação de ganhos comerciais.",
+    "avaliacao": "O documento apresenta uma prova técnica inicial, com lógica de negócio pertinente, mas evidência experimental insuficiente para um TCC concluído. Faltam testes documentados das operações centrais e uma discussão mais consistente da contribuição frente a soluções existentes. A extensão reduzida não é o motivo da nota; a principal limitação é a validação ausente.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 7, seção 1.5; p. 13, seções 4.1–4.3",
+        "A avaliação é limitada à inspeção de interface e código, sem teste formal.",
+        "Executar e registrar casos com estado inicial, requisição, resultado esperado e observado: recebimento, transferência, saldo insuficiente, venda repetida, item inválido e falha com reversão da transação."
+      ],
+      [
+        "Alta",
+        "p. 11, seção 3.5, Código 2",
+        "A deduplicação é mostrada por consulta anterior à inserção; a transação e as restrições não aparecem no trecho.",
+        "Explicitar o limite transacional, a unicidade de sale_id e a estratégia para concorrência. Testar duas vendas simultâneas e duas entregas do mesmo evento; não presumir uma falha real apenas a partir do recorte de código."
+      ],
+      [
+        "Alta",
+        "p. 10, seção 3.3, Quadro 2; p. 11, Código 2",
+        "O quadro de movimentos lista occurred_at, enquanto o código utiliza event_id, product_code e note; a estrutura completa não está demonstrada.",
+        "Apresentar esquema relacional ou DDL com chaves, relacionamentos e restrições, reconciliando o quadro com a implementação. Mostrar como o histórico permite reconstruir o saldo."
+      ],
+      [
+        "Alta",
+        "pp. 6 e 13–14; objetivos, atendimento aos objetivos e conclusão",
+        "O objetivo geral menciona o fluxo demonstrativo, mas a seção 4.2 o considera parcialmente atendido junto da consulta de ofertas pendente.",
+        "Montar uma matriz objetivo–requisito–teste–situação. Separar o núcleo efetivamente entregue da consulta externa planejada e justificar o atendimento parcial com critérios explícitos."
+      ],
+      [
+        "Média",
+        "pp. 8–9, capítulo 2; p. 16, referências",
+        "A fundamentação apoia tecnologias e estoque, mas não compara sistemas ou pesquisas de controle de estoque semelhantes.",
+        "Acrescentar trabalhos relacionados e comparar unidade de venda, estoque por local, integração, rastreabilidade e limitações, esclarecendo a contribuição específica do protótipo."
+      ],
+      [
+        "Média",
+        "pp. 9–10, seções 2.5 e 3.1–3.3",
+        "O domínio refrigerado é representado principalmente pelo local; não há lote, validade, temperatura ou perdas.",
+        "Justificar por que o recorte de unidade e localização resolve a parcela escolhida do problema. Discutir lote, validade e perdas como limitações do domínio, sem apresentar sensores como funcionalidade entregue."
+      ],
+      [
+        "Média",
+        "pp. 11–12 e 17; comunicação com PDV",
+        "Os exemplos cobrem uma venda positiva, mas não descrevem contratos de erro, estorno ou reenvio com payload diferente.",
+        "Documentar códigos de resposta, validação, cancelamento e semântica da chave de idempotência. Incluir exemplos reproduzíveis e instruções para obter e executar o protótipo."
+      ],
+      [
+        "Baixa",
+        "pp. 11 e 14–15; Código 2 e conclusão",
+        "O Código 2 exibe literalmente ‘&lt;’ no PDF; a conclusão termina com ‘campo.’ isolado na p. 15; a figura da placa futura pouco sustenta a avaliação atual.",
+        "Corrigir o operador para um trecho de código executável e ajustar a composição. Reservar a ilustração de hardware a uma discussão que explique sua contribuição. Priorizar capturas do protótipo e resultados de testes."
+      ]
+    ],
+    "perguntas": [
+      "Como provar que uma transferência mantém o estoque total e uma venda duplicada só produz uma baixa?",
+      "Que evidência concreta permite considerar o protótipo funcional além da inspeção de código e interface?"
+    ],
+    "nota_tecnica": 5.5,
+    "nota_final": 6.0,
+    "ajuste": 0.5,
+    "arquivo": "Nathali_Lima_TCC_ColdStock.pdf",
+    "sha256": "b7ac414fc68401a576996889973841cc7962f496f4fe7b77d7a4fde6105cab8b",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Rafael Lucas",
-    "ra": "G797752",
     "aluno": "Rafael Lucas Segal Ramos",
     "titulo": "Modernize: sistema web integrado para gestão fiscal e monitoramento empresarial",
     "pontos": [
@@ -965,14 +1123,14 @@
       "Que testes comprovam que uma conta não consegue usar o certificado de uma empresa pertencente a outra conta?"
     ],
     "nota_tecnica": 7.3,
-    "nota_final": 7.7,
-    "ajuste": 0.4,
+    "nota_final": 7.8,
+    "ajuste": 0.5,
     "arquivo": "Rafael Lucas_Segal Ramos_TCC Monografia -  Rafael G79775-2.docx",
-    "sha256": "e74d6182bfa99ebb6626908c74321ccd52dd240c0235750a0ccb80397fdcbde8"
+    "sha256": "e74d6182bfa99ebb6626908c74321ccd52dd240c0235750a0ccb80397fdcbde8",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Ricardo",
-    "ra": "G862AB6",
     "aluno": "Ricardo Teixeira Leme Braguim",
     "titulo": "Sistema de monitoramento de qualidade da água em pesqueiro utilizando sensores IoT e plataforma flutuante com alimentação fotovoltaica",
     "pontos": [
@@ -1040,14 +1198,14 @@
       "Qual evidência comprova que os alertas de pH e turbidez correspondem à água real enquanto a calibração está pendente?"
     ],
     "nota_tecnica": 6.3,
-    "nota_final": 6.7,
-    "ajuste": 0.4,
+    "nota_final": 6.8,
+    "ajuste": 0.5,
     "arquivo": "Ricardo _Teixeira Leme Braguim_TCC_Ricardo_Teixeira_Leme_Braguim.pdf",
-    "sha256": "b36b2728f6631fe04cd7feb4796ec1f7eb59224255190bb73e5f593566d7ea09"
+    "sha256": "b36b2728f6631fe04cd7feb4796ec1f7eb59224255190bb73e5f593566d7ea09",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Tiago",
-    "ra": "G76AHF6",
     "aluno": "Tiago do Carmo Geraldino",
     "titulo": "Controle semafórico adaptativo e monitoramento de tráfego com visão computacional",
     "pontos": [
@@ -1115,14 +1273,14 @@
       "O ganho permanece se os planos tiverem condições equivalentes e a espera da via transversal também for contabilizada?"
     ],
     "nota_tecnica": 6.8,
-    "nota_final": 7.2,
-    "ajuste": 0.4,
+    "nota_final": 7.3,
+    "ajuste": 0.5,
     "arquivo": "Tiago _Geraldino_TCC-SEMAFORO-ADAPTATIVO-TIAGO-GERALDINO.pdf",
-    "sha256": "e9123b6f7c12289c0735c43a473813f81a66e9d151abe103df76fabc763c65af"
+    "sha256": "e9123b6f7c12289c0735c43a473813f81a66e9d151abe103df76fabc763c65af",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Vinícius",
-    "ra": "F3520C5",
     "aluno": "Vinícius Araujo de Freitas",
     "titulo": "Compartilhaê: plataforma web distribuída para doação de alimentos entre pessoas físicas",
     "pontos": [
@@ -1190,14 +1348,14 @@
       "Que métrica de impacto evita somar unidades incompatíveis e distingue reserva de alimento efetivamente aproveitado?"
     ],
     "nota_tecnica": 8.4,
-    "nota_final": 8.8,
-    "ajuste": 0.4,
+    "nota_final": 8.9,
+    "ajuste": 0.5,
     "arquivo": "Vinícius_Freitas_TCC - F3520C5 - Vinicius Freitas.pdf",
-    "sha256": "62cecb9e5e421fae09d8e8d6a6750d260950cc1afb8781141c5c618a24dadc6a"
+    "sha256": "62cecb9e5e421fae09d8e8d6a6750d260950cc1afb8781141c5c618a24dadc6a",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Vitor",
-    "ra": "G7870J2",
     "aluno": "Vitor Aparecido Lavezzo",
     "titulo": "Sistema inteligente para explicação e recomendação de ações diante de anomalias detectadas por regras e Machine Learning — AnomalyDetect",
     "pontos": [
@@ -1265,14 +1423,14 @@
       "Uma pessoa sem formação técnica entende a causa e escolhe uma ação segura após ler a explicação?"
     ],
     "nota_tecnica": 8.5,
-    "nota_final": 8.9,
-    "ajuste": 0.4,
+    "nota_final": 9.0,
+    "ajuste": 0.5,
     "arquivo": "Vitor_Aparecido Lavezzo_TCC - G7870J2 - Vitor Aparecido Lavezzo.pdf",
-    "sha256": "533d5ca2e82a3a812bddb63860c3094e5eb66bb573e92f8787130975252856c8"
+    "sha256": "533d5ca2e82a3a812bddb63860c3094e5eb66bb573e92f8787130975252856c8",
+    "data_avaliacao": "2026-12-06"
   },
   {
     "id": "Ygor",
-    "ra": "G84FJJ9",
     "aluno": "Ygor Vinicius Gomes Pereira",
     "titulo": "SafeWork: sistema inteligente de identificação e mitigação de riscos de acidentes de trabalho",
     "pontos": [
@@ -1341,84 +1499,10 @@
       "Qual taxa de infração perdida aparece quando limiares baixos aceitam equivocadamente um EPI presente?"
     ],
     "nota_tecnica": 6.9,
-    "nota_final": 7.3,
-    "ajuste": 0.4,
+    "nota_final": 7.4,
+    "ajuste": 0.5,
     "arquivo": "Ygor_vinicius_TCC_SafeWork_Ygor.pdf",
-    "sha256": "c83fa75d159a78e72d397ddf5813065af1c79fd186e65b7d18e0f2809986e409"
-  },
-  {
-    "id": "isaac",
-    "ra": "G769368",
-    "aluno": "Isaac Vinícius de Carvalho Amorim",
-    "titulo": "TradeOn: desenvolvimento e avaliação experimental de um sistema automatizado para análise do mercado de criptomoedas",
-    "pontos": [
-      0.95,
-      1.35,
-      1.2,
-      1.75,
-      1.8,
-      1.35
-    ],
-    "meritos": "Forte maturidade na apresentação de resultados negativos, custos, sobreajuste e vieses. Distingue sinais de episódios, escore de probabilidade e resultado histórico de validação prospectiva. Corrige erros anteriores de forma rastreável, compara famílias de estratégias e mantém a conclusão fora da amostra como inconclusiva.",
-    "avaliacao": "Trabalho entre os mais sólidos em raciocínio experimental, com contribuição metodológica clara e fundamentação pertinente. A robustez ainda depende de acesso aos artefatos, cronologia verificável do pré-registro e correção das redenominações. Algumas expressões de retorno e inferência estatística precisam ser afinadas para evitar dar aos números um significado econômico maior do que o cálculo sustenta.",
-    "apontamentos": [
-      [
-        "Alta",
-        "p. 33, seção 4.1; p. 36, Tabela 3",
-        "102,20% de custos resulta de 511 × 0,2%; −87,86% é apresentado como retorno acumulado líquido.",
-        "Esclarecer se os valores são soma de retornos por episódio ou retorno de carteira. Apresentar capital alocado, sobreposição, ponderação, composição e curva patrimonial; sem isso, a soma em pontos percentuais não equivale a uma perda percentual do patrimônio."
-      ],
-      [
-        "Alta",
-        "pp. 15, 31–35; pré-registro e forward",
-        "O snapshot tem identificação de setembro, dados até julho e agosto/setembro são chamados de prospectivos.",
-        "Apresentar commits datados de hipóteses e congelamento anteriores à observação dos meses avaliados, hashes e logs. Distinguir teste histórico separado de acompanhamento efetivamente prospectivo; o identificador do snapshot, isoladamente, não comprova nem refuta a cronologia."
-      ],
-      [
-        "Alta",
-        "pp. 25 e 40; qualidade dos dados",
-        "A base ainda contém redenominações não ajustadas, reconhecidas nas limitações.",
-        "Corrigir ou excluir eventos afetados com regra documentada e repetir estratégias, benchmarks e cortes de cauda. Comparar antes/depois; controlar sobrevivência não elimina distorções mecânicas dos preços."
-      ],
-      [
-        "Alta",
-        "p. 25; bitemporalidade",
-        "Instante de ingestão e consulta histórica são descritos como reconstrução exata da informação disponível em qualquer data.",
-        "Distinguir data de mercado, disponibilidade pública original e ingestão no banco. Documentar revisões da fonte, calendário de negociação, deslistagem e seleção de liquidez com informação disponível à época; bitemporalidade local não prova ausência de antecipação na fonte."
-      ],
-      [
-        "Média",
-        "pp. 20 e 31–35; procedimentos estatísticos",
-        "São citados Newey-West, bootstrap em blocos, PSR e múltiplas tentativas, sem todos os parâmetros e resultados de critérios.",
-        "Publicar defasagens, tamanho de bloco, repetições, benchmark, anualização, subperíodos e lista de tentativas. Mostrar o cumprimento de cada critério por estratégia e discutir seleção entre famílias; incluir as premissas de alfa e poder no cálculo de ‘248 anos’."
-      ],
-      [
-        "Média",
-        "pp. 34–35; carry e intervalo",
-        "A média de dois meses é comparada ao intervalo da média histórica, e margem/liquidação não foram modeladas.",
-        "Não interpretar o intervalo da média histórica como intervalo preditivo para dois meses. Completar contabilidade das duas pernas, financiamento, base e margem e demonstrar sensibilidade; manter a conclusão prospectiva indeterminada."
-      ],
-      [
-        "Média",
-        "pp. 26, 30 e 33–34; componente técnico e IA",
-        "O erro 1m/1M é corrigido em agosto; correlações por componente sustentam a explicação de que o motor destrói o ordenamento.",
-        "Separar versões e períodos antes/depois e acrescentar ablação com mesma amostra de decisões. Informar modelo, prompt, falhas e configuração da IA; neutralidade não distingue falta de capacidade de problema de integração."
-      ],
-      [
-        "Média",
-        "pp. 15–16, 25 e 31–40; reprodutibilidade",
-        "Há descrição de snapshots, protocolos e testes, mas a lista de referências não oferece um caminho explícito para todos os artefatos próprios.",
-        "Disponibilizar repositório/versionamento, manifesto e checksums, scripts e dados distribuíveis, ou instruções para reconstruí-los. Registrar horizonte e política de carteira por estratégia e harmonizar unidades na comparação; o resultado metodológico deve poder ser repetido por outro avaliador."
-      ]
-    ],
-    "perguntas": [
-      "−87,86% representa retorno de uma carteira implementável ou soma de retornos de episódios com capital e sobreposição diferentes?",
-      "Quais registros comprovam que as regras estavam congeladas antes de agosto e setembro e quais conclusões mudam ao corrigir redenominações?"
-    ],
-    "nota_tecnica": 8.4,
-    "nota_final": 8.8,
-    "ajuste": 0.4,
-    "arquivo": "isaac_Carvalho _TCC_TradeOn_v2.7.pdf",
-    "sha256": "bb6f6bfcbfbeddb8a07a0fd8f29a6c1e5d436322e1b8fb366e4a9bed932170af"
+    "sha256": "c83fa75d159a78e72d397ddf5813065af1c79fd186e65b7d18e0f2809986e409",
+    "data_avaliacao": "2026-12-06"
   }
 ]

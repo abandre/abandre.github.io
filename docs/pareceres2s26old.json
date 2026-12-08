@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "Bernardo",
+    "ra": "G810DG9",
+    "aluno": "Bernardo de Oliveira Rodrigues dos Santos",
+    "titulo": "O uso adequado da IA e a importância de sua regulamentação",
+    "pontos": [
+      0.9,
+      1.2,
+      0.85,
+      1.25,
+      1.05,
+      1.25
+    ],
+    "meritos": "Tema relevante; fontes institucionais e acadêmicas diversificadas; distingue projeto de lei de norma vigente e instrumentos voluntários de instrumentos legislativos. A modalidade bibliográfica e documental é pertinente e não exige desenvolvimento de software.",
+    "avaliacao": "Revisão narrativa coerente e bem organizada, mas a contribuição analítica ainda se aproxima de uma síntese de princípios conhecidos. A seleção do corpus e o caminho entre documentos, categorias e diretrizes precisam se tornar auditáveis. As conclusões são plausíveis no corpus apresentado, porém a pesquisa não demonstra a eficácia das medidas propostas.",
+    "apontamentos": [
+      [
+        "Alta",
+        "§§0233–0257; seções 1.2 e 1.3",
+        "O recorte abrange desinformação, biometria, trabalho, direitos autorais e governança internacional.",
+        "Formular uma pergunta central explícita e limitar setores, período e jurisdições. Relacionar cada objetivo a uma evidência ou produto analítico para evitar uma discussão excessivamente ampla."
+      ],
+      [
+        "Alta",
+        "§§0269–0271; seção 1.5",
+        "O levantamento informa fontes e quatro eixos, sem apresentar buscas, datas, critérios de seleção ou quantidade de documentos.",
+        "Documentar o corpus e o protocolo de seleção, mesmo sendo revisão narrativa: bases, termos, período, inclusão/exclusão e limitações. Não é necessário converter o trabalho em revisão sistemática."
+      ],
+      [
+        "Alta",
+        "§0271 e §§0432–0439; metodologia e resultados",
+        "São anunciados quatro critérios de confronto documental, mas os resultados não mostram sua aplicação documento a documento.",
+        "Construir uma matriz com fonte, risco, direito afetado, mecanismo de mitigação e aplicabilidade brasileira; usar os achados dessa matriz para sustentar as convergências e divergências."
+      ],
+      [
+        "Alta",
+        "§§0404–0407; seção 3.4",
+        "A análise do PL 2.338/2023 resume sua arquitetura em termos gerais.",
+        "Identificar a versão e a data de corte do texto examinado, citar dispositivos específicos e comparar obrigações, exceções e fiscalização. Registrar a situação legislativa como informação datada, sem presumir validade permanente."
+      ],
+      [
+        "Média",
+        "§§0410–0419; seção 3.5",
+        "As diretrizes são apresentadas como princípios gerais, como transparência, supervisão e auditoria.",
+        "Explicitar a contribuição autoral: responsável, procedimento, evidência verificável, custo e limitação de cada diretriz. Aplicar o conjunto a um caso concreto, por exemplo uma plataforma de imagens generativas."
+      ],
+      [
+        "Média",
+        "§§0437–0439 e §§0458–0462; resultados e conclusão",
+        "O texto privilegia convergências e emprega a expressão ‘a pesquisa demonstrou’.",
+        "Discutir conflitos entre instrumentos, alternativas e custos de implementação. Distinguir o que foi identificado nas fontes do que é recomendação do autor; acrescentar limitações de seleção e interpretação."
+      ],
+      [
+        "Média",
+        "§0516, §0518, §0524 e §0527; referências",
+        "O projeto aparece com identificação de 2023 e registro de 2025; o AI RMF consta sob autoria institucional e sob Tabassi.",
+        "Explicar a versão legislativa consultada e conferir se as duas entradas do AI RMF remetem ao mesmo documento, consolidando-as quando apropriado. Uniformizar as chamadas no corpo."
+      ],
+      [
+        "Baixa",
+        "§0010, §0032 e §0410",
+        "Há variação ‘da sua’/‘de sua’ no título; o título da seção 3.5 incorpora ‘Governança baseada em risco’.",
+        "Uniformizar o título e separar o cabeçalho da primeira diretriz. Fazer revisão final dos elementos de modelo da folha de aprovação."
+      ]
+    ],
+    "perguntas": [
+      "Qual diretriz proposta resulta da sua própria análise e como um caso concreto permite avaliá-la?",
+      "Que divergências entre os referenciais impedem transpor diretamente o modelo europeu ao Brasil?"
+    ],
+    "nota_tecnica": 6.5,
+    "nota_final": 6.9,
+    "ajuste": 0.4,
+    "arquivo": "Bernardo_Oliveira_Bernardo_TCC final.docx",
+    "sha256": "3445f774afbf0266ab26574a700144330823a76c2d2f882ae820b2590c4d0623"
+  },
+  {
+    "id": "Nathali",
+    "ra": "G766725",
+    "aluno": "Nathali Vitoria Santos de Lima",
+    "titulo": "ColdStock: sistema web para controle de estoque de produtos refrigerados",
+    "pontos": [
+      0.9,
+      0.8,
+      0.8,
+      1.4,
+      0.5,
+      1.1
+    ],
+    "meritos": "Problema operacional delimitado; distingue entrada, transferência e venda; considera unidade-base, transação e deduplicação. O texto declara com clareza os dados sintéticos, as funções pendentes e a ausência de comprovação de ganhos comerciais.",
+    "avaliacao": "O documento apresenta uma prova técnica inicial, com lógica de negócio pertinente, mas evidência experimental insuficiente para um TCC concluído. Faltam testes documentados das operações centrais e uma discussão mais consistente da contribuição frente a soluções existentes. A extensão reduzida não é o motivo da nota; a principal limitação é a validação ausente.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 7, seção 1.5; p. 13, seções 4.1–4.3",
+        "A avaliação é limitada à inspeção de interface e código, sem teste formal.",
+        "Executar e registrar casos com estado inicial, requisição, resultado esperado e observado: recebimento, transferência, saldo insuficiente, venda repetida, item inválido e falha com reversão da transação."
+      ],
+      [
+        "Alta",
+        "p. 11, seção 3.5, Código 2",
+        "A deduplicação é mostrada por consulta anterior à inserção; a transação e as restrições não aparecem no trecho.",
+        "Explicitar o limite transacional, a unicidade de sale_id e a estratégia para concorrência. Testar duas vendas simultâneas e duas entregas do mesmo evento; não presumir uma falha real apenas a partir do recorte de código."
+      ],
+      [
+        "Alta",
+        "p. 10, seção 3.3, Quadro 2; p. 11, Código 2",
+        "O quadro de movimentos lista occurred_at, enquanto o código utiliza event_id, product_code e note; a estrutura completa não está demonstrada.",
+        "Apresentar esquema relacional ou DDL com chaves, relacionamentos e restrições, reconciliando o quadro com a implementação. Mostrar como o histórico permite reconstruir o saldo."
+      ],
+      [
+        "Alta",
+        "pp. 6 e 13–14; objetivos, atendimento aos objetivos e conclusão",
+        "O objetivo geral menciona o fluxo demonstrativo, mas a seção 4.2 o considera parcialmente atendido junto da consulta de ofertas pendente.",
+        "Montar uma matriz objetivo–requisito–teste–situação. Separar o núcleo efetivamente entregue da consulta externa planejada e justificar o atendimento parcial com critérios explícitos."
+      ],
+      [
+        "Média",
+        "pp. 8–9, capítulo 2; p. 16, referências",
+        "A fundamentação apoia tecnologias e estoque, mas não compara sistemas ou pesquisas de controle de estoque semelhantes.",
+        "Acrescentar trabalhos relacionados e comparar unidade de venda, estoque por local, integração, rastreabilidade e limitações, esclarecendo a contribuição específica do protótipo."
+      ],
+      [
+        "Média",
+        "pp. 9–10, seções 2.5 e 3.1–3.3",
+        "O domínio refrigerado é representado principalmente pelo local; não há lote, validade, temperatura ou perdas.",
+        "Justificar por que o recorte de unidade e localização resolve a parcela escolhida do problema. Discutir lote, validade e perdas como limitações do domínio, sem apresentar sensores como funcionalidade entregue."
+      ],
+      [
+        "Média",
+        "pp. 11–12 e 17; comunicação com PDV",
+        "Os exemplos cobrem uma venda positiva, mas não descrevem contratos de erro, estorno ou reenvio com payload diferente.",
+        "Documentar códigos de resposta, validação, cancelamento e semântica da chave de idempotência. Incluir exemplos reproduzíveis e instruções para obter e executar o protótipo."
+      ],
+      [
+        "Baixa",
+        "pp. 11 e 14–15; Código 2 e conclusão",
+        "O Código 2 exibe literalmente ‘&lt;’ no PDF; a conclusão termina com ‘campo.’ isolado na p. 15; a figura da placa futura pouco sustenta a avaliação atual.",
+        "Corrigir o operador para um trecho de código executável e ajustar a composição. Reservar a ilustração de hardware a uma discussão que explique sua contribuição. Priorizar capturas do protótipo e resultados de testes."
+      ]
+    ],
+    "perguntas": [
+      "Como provar que uma transferência mantém o estoque total e uma venda duplicada só produz uma baixa?",
+      "Que evidência concreta permite considerar o protótipo funcional além da inspeção de código e interface?"
+    ],
+    "nota_tecnica": 5.5,
+    "nota_final": 5.9,
+    "ajuste": 0.4,
+    "arquivo": "Nathali_Lima_TCC_ColdStock.pdf",
+    "sha256": "b7ac414fc68401a576996889973841cc7962f496f4fe7b77d7a4fde6105cab8b"
+  },
+  {
+    "id": "Kayky",
+    "ra": "F3511B8",
+    "aluno": "Kayky Azevedo da Rocha",
+    "titulo": "Sistema de recomendação educacional inteligente com inteligência artificial explicável (XAI) para estudantes",
+    "pontos": [
+      0.9,
+      1.1,
+      1.0,
+      1.6,
+      1.65,
+      1.05
+    ],
+    "meritos": "Compara seis abordagens, apresenta ablação, partida a frio, repetição com sementes e verificações de explicabilidade. Reconhece dados sintéticos, ausência de usuários reais e a limitação do conceito de estilos de aprendizagem.",
+    "avaliacao": "Protótipo com avaliação quantitativa mais desenvolvida que uma simples demonstração de telas. Entretanto, o gerador sintético e a comparação entre modelos precisam de maior transparência, e parte das conclusões sobre explicabilidade e benefício pedagógico excede os testes. A redação e a consistência entre planejamento e execução exigem revisão ampla.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 16, seção 3.1",
+        "As 48.000 interações são divididas em 80%/20%, mas o agrupamento da divisão e o cálculo da popularidade não são detalhados.",
+        "Informar se o particionamento ocorre por interação, aluno ou tempo; calcular atributos agregados somente no treino. Publicar o gerador, sementes e regras probabilísticas para examinar possível vazamento e circularidade."
+      ],
+      [
+        "Alta",
+        "pp. 21–22, seções 3.3–3.4",
+        "Os modelos de referência ficam próximos do acaso e o texto explica que não usam nota e ajuste de nível, atributos presentes no gerador e no SREI.",
+        "Comparar também abordagens com acesso ao mesmo conjunto de informações e descrever ajuste de hiperparâmetros. Relatar o ganho sobre regressão logística e seu tamanho de efeito, além do valor-p."
+      ],
+      [
+        "Alta",
+        "pp. 23–24, seção 3.5",
+        "A propriedade de eficiência de Shapley e a concordância com LIME são usadas para afirmar implementação correta e explicações fiéis.",
+        "Tratar a eficiência como teste de consistência, sem tomá-la como prova suficiente de correção, estabilidade ou compreensão humana. Validar contra implementação de referência, variar amostras de fundo e medir fidelidade local e estabilidade separadamente."
+      ],
+      [
+        "Alta",
+        "pp. 5, 25 e 27; resumo, discussão e conclusão",
+        "O texto associa os resultados à confiança e aprendizagem equitativa; não houve participantes reais.",
+        "Restringir as conclusões a desempenho e diferenças entre grupos na simulação. Corrigir a frase da seção 4.2 que sugere satisfação e efeito na aprendizagem já verificados, em conflito com o quadro e as limitações."
+      ],
+      [
+        "Média",
+        "p. 11, seção 1.5",
+        "A revisão é chamada de sistemática, mas são informadas apenas as bases.",
+        "Apresentar estratégia de busca, datas, elegibilidade, seleção e síntese, ou designá-la como revisão narrativa. Uniformizar os tempos verbais para relatar o que efetivamente foi realizado."
+      ],
+      [
+        "Média",
+        "p. 15, seção 2.1.5; pp. 16 e 25",
+        "A fundamentação prevê React/PostgreSQL, enquanto os resultados usam HTML/JavaScript/SQLite; aparece ‘Metadata’ como criadora do React.",
+        "Reescrever a descrição tecnológica em função da arquitetura entregue, explicar decisões e corrigir nomes próprios. Não é necessário migrar a stack apenas para corresponder ao planejamento inicial."
+      ],
+      [
+        "Média",
+        "pp. 16 e 26; atributos e limitações",
+        "O gerador recompensa compatibilidade com categorias de estilo de aprendizagem, que o próprio texto reconhece como questionadas.",
+        "Distinguir preferência declarada de eficácia pedagógica; testar a ablação desse atributo e explicitar que recuperar a regra do gerador não valida a hipótese educacional."
+      ],
+      [
+        "Média",
+        "pp. 8–10, 16, 21 e 23–25",
+        "Há expressões como ‘a SREI reinou’, referência indefinida a ‘NEURO’ e remissões à Tabela 2 onde o conteúdo está na Tabela 3.",
+        "Revisar a linguagem acadêmica, listar exatamente os oito atributos, definir todas as siglas e corrigir remissões, títulos e elementos de modelo da p. 3. Incluir localização do script build_results.py mencionado na p. 16."
+      ]
+    ],
+    "perguntas": [
+      "Quanto do ganho desaparece quando todos os modelos recebem os mesmos atributos do aluno?",
+      "Como você distingue fidelidade matemática da explicação de compreensão por professores e alunos?"
+    ],
+    "nota_tecnica": 7.3,
+    "nota_final": 7.7,
+    "ajuste": 0.4,
+    "arquivo": "Kayky _Azevedo da Rocha_TCC_SREI_Kayky_azevedo da Rocha_F3511B8.pdf",
+    "sha256": "6c02506ed742c4678fb6ecab2664d4e806102ea602da24bdcdef3e8494cc434a"
+  },
+  {
+    "id": "Mateus",
+    "ra": "N0479B4",
+    "aluno": "Mateus Honório dos Santos",
+    "titulo": "Desenvolvimento de uma plataforma digital para apoio à criação de novos negócios — Educa+",
+    "pontos": [
+      0.95,
+      1.3,
+      1.15,
+      1.7,
+      1.5,
+      1.4
+    ],
+    "meritos": "Boa ligação entre necessidade, decisão de projeto e teste. Os cálculos de margem são verificáveis e independentes da IA; o texto registra falhas, correções e diferenças entre navegador, emulador e aparelho físico. A fundamentação é articulada com o produto e as limitações são explícitas.",
+    "avaliacao": "Trabalho consistente de engenharia de software aplicada, com redação clara e testes concretos do fluxo. A contribuição é demonstrada no nível funcional; o benefício formativo ainda é uma hipótese. Para maior maturidade acadêmica, faltam protocolo de testes consolidado, reprodutibilidade da IA e avaliação sistemática das fronteiras de segurança e sincronização.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 13–14 e 25–27; metodologia e resultados",
+        "Os testes são descritos em narrativa e no Quadro 2, com versões e ambientes diferentes.",
+        "Consolidar uma matriz de casos com identificador, versão, ambiente, entrada, resultado esperado, observado e evidência. Informar o total executado e a cobertura por requisito, preservando a distinção entre os três testes Android e os roteiros de navegador."
+      ],
+      [
+        "Alta",
+        "p. 18, seção 3.1; p. 25",
+        "Há sincronização com revisão e detecção de conflito, mas os resultados não apresentam um conflito entre dois aparelhos.",
+        "Testar alteração concorrente, envio repetido, interrupção de rede e recuperação após falha. Documentar a política de resolução e a prevenção de pontuação duplicada com evidência de execução."
+      ],
+      [
+        "Alta",
+        "pp. 16, 24 e 27; assistente e negociação",
+        "A reação do Gemini foi verificada em duas etapas, mas não há avaliação própria de qualidade das respostas.",
+        "Registrar modelo/versão, instruções, parâmetros e exemplos de saída. Avaliar um conjunto de negociações e dúvidas com critérios de correção, pertinência e coerência com os cálculos determinísticos."
+      ],
+      [
+        "Média",
+        "p. 18, seção 3.1; p. 26, seção 4.3",
+        "O texto explica a restrição da ponte WebView e a chave no servidor; a verificação de acesso mostra HTTP 401 em uma rota.",
+        "Apresentar testes de isolamento entre contas, expiração de sessão, autorização dos registros privados e exposição da ponte a conteúdo externo. O 401 isolado não valida todo o controle de acesso."
+      ],
+      [
+        "Média",
+        "pp. 22 e 26; simulador",
+        "São demonstrados cenários financeiros e margens não positivas.",
+        "Acrescentar casos de arredondamento de centavos, taxa nula, entradas inválidas, limites de quantidade e precisão numérica; registrar os valores esperados e a regra de arredondamento."
+      ],
+      [
+        "Média",
+        "pp. 27–28 e 31; limites, conclusão e Apêndice A",
+        "O roteiro com empreendedores é proposto para o futuro; a conclusão desenvolve a pergunta educacional em aberto.",
+        "Manter a distinção entre validação do software e aprendizagem. Na conclusão, acrescentar uma síntese objetiva de atendimento aos quatro objetivos; para o estudo futuro, definir participantes e critérios de análise antes da aplicação."
+      ],
+      [
+        "Baixa",
+        "pp. 13 e 17; revisão narrativa e trabalhos relacionados",
+        "Há boa discussão de dois projetos próximos, mas o procedimento de seleção da revisão não é descrito.",
+        "Registrar bases, termos, período e critérios usados na revisão narrativa; acrescentar comparação sintética entre público, recurso, avaliação e contribuição do Educa+."
+      ]
+    ],
+    "perguntas": [
+      "Como um teste com dois dispositivos comprovaria a resolução de conflitos e a idempotência do progresso?",
+      "Que evidência distinguiria um empreendedor que compreendeu a margem de outro que apenas repetiu o valor da tela?"
+    ],
+    "nota_tecnica": 8.0,
+    "nota_final": 8.4,
+    "ajuste": 0.4,
+    "arquivo": "TCC_MateusHonorio.pdf",
+    "sha256": "b9f57ef4eb1e7aa75a459c4ddc429d751a5eb5cabf882d68a37ade456e3bbd19"
+  },
+  {
+    "id": "Clara",
+    "ra": "G759826",
+    "aluno": "Clara Chavarette Zanetti",
+    "titulo": "Desenvolvimento de um aplicativo móvel para identificação de interesses digitais e recomendação de atividades — Fênix Focus",
+    "pontos": [
+      0.9,
+      1.05,
+      0.9,
+      1.65,
+      1.0,
+      1.1
+    ],
+    "meritos": "Integração tecnológica coerente entre Android, servidor, modelos locais e persistência. Reconhece que exposição não equivale necessariamente a preferência e distingue classificação conclusiva de acurácia. Resumo e conclusão registram a ausência de comprovação de efeitos comportamentais.",
+    "avaliacao": "O protótipo demonstra uma proposta pertinente e um fluxo implementado, porém a validação se limita a quatro sessões e oito registros classificados. Ainda não há evidência suficiente sobre qualidade da classificação, adequação das recomendações e custo operacional. A redação introdutória faz afirmações mais fortes do que o desenho do estudo pode sustentar.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 38, seção 4.1",
+        "São relatadas quatro sessões, 732 segundos, oito classificações e quatro recomendações; 87,5% é a fração de respostas conclusivas.",
+        "Ampliar e rotular manualmente uma amostra por categoria, apresentar matriz de confusão, precisão, revocação e taxa de abstenção. Preservar a distinção já feita no texto: resposta conclusiva não significa classificação correta."
+      ],
+      [
+        "Alta",
+        "pp. 28–29, seções 3.4–3.5",
+        "A frequência de captura e o cálculo de duração de cada conteúdo não são especificados.",
+        "Definir amostragem, deduplicação de frames, transições, tratamento de falhas e atribuição dos intervalos às categorias. Testar vídeos rápidos, tela estática e saída do aplicativo para verificar se o tempo acumulado é confiável."
+      ],
+      [
+        "Alta",
+        "p. 22, RNF04; p. 36, seção 3.8",
+        "O requisito pede proteção contra acesso não autorizado; autenticação fortalecida, proteção de transmissão e exclusão pelo usuário permanecem previstas.",
+        "Indicar o estado de atendimento do requisito e detalhar minimização, retenção e descarte, inclusive em logs e falhas. Demonstrar isolamento entre usuários e a exclusão das imagens; ‘local’ no servidor não significa processamento no próprio celular."
+      ],
+      [
+        "Alta",
+        "pp. 12–15; contextualização, tema e justificativa",
+        "O texto passa de tempo no smartphone para tempo em redes sociais e afirma causalidade e equivalência de danos com substâncias ilícitas.",
+        "Separar as medidas citadas e as respectivas populações; rever as fontes e substituir generalizações por afirmações proporcionais ao desenho dos estudos. Tratar Brain Rot como expressão contextual, sem transformá-lo em desfecho clínico demonstrado pelo aplicativo."
+      ],
+      [
+        "Média",
+        "pp. 26 e 29; modelos e geração",
+        "São informadas famílias Qwen3-VL e Gemma 3, sem variante, quantização, prompts ou parâmetros.",
+        "Registrar configuração, hardware, versões, prompts completos e validação do JSON; definir tratamento de saída inválida e critérios para marcar uma imagem como inconclusiva."
+      ],
+      [
+        "Média",
+        "pp. 29–30 e 37–39; recomendações e resultados",
+        "A geração de sugestões é demonstrada, mas a pertinência para o usuário não é avaliada.",
+        "Aplicar uma rubrica de relevância, viabilidade e diversidade das atividades e comparar com uma regra simples por categoria. Na etapa com usuários, separar aceitação das sugestões de redução do tempo de uso."
+      ],
+      [
+        "Média",
+        "p. 22, RNF05; pp. 37–38",
+        "O requisito de tempo adequado não tem limiar nem resultados de latência, bateria ou rede.",
+        "Medir tempo de classificação e recomendação, volume transmitido e consumo no aparelho, com configuração e número de observações. Relacionar os valores a critérios de aceitação."
+      ],
+      [
+        "Baixa",
+        "pp. 21–22, 26–27 e 40–42",
+        "Há introduções repetidas nos requisitos, duas subseções 3.3.4 e divergência entre ‘Da Silva Leal (2012)’ na p. 20 e referência de 2013.",
+        "Eliminar repetições, renumerar subseções e conferir autores, anos e referências completas. Atualizar o sumário após a revisão."
+      ]
+    ],
+    "perguntas": [
+      "Como o sistema distingue interesse de exposição induzida pelo algoritmo da rede social?",
+      "Qual é a taxa de acerto real das classificações e como você a separa da taxa de respostas conclusivas?"
+    ],
+    "nota_tecnica": 6.6,
+    "nota_final": 7.0,
+    "ajuste": 0.4,
+    "arquivo": "Clara_Zanetti_TCC Clara Zanetti - CC Unip 1.pdf",
+    "sha256": "f3dd711134ae04ea84a0639f2e2ee5ec752918bc19aaa066544b7a7ce30f212f"
+  },
+  {
+    "id": "Felipe",
+    "ra": "N065AH0",
+    "aluno": "Felipe Cassimiro dos Santos",
+    "titulo": "Avaliação comparativa de LLMs abertos e proprietários na classificação de doenças em plantas usando imagens e prompting avançado",
+    "pontos": [
+      0.9,
+      1.15,
+      1.0,
+      1.55,
+      1.55,
+      1.05
+    ],
+    "meritos": "Compara os mesmos 50 exemplos em seis condições, apresenta métricas por classe e mantém respostas inválidas no denominador. Reconhece limitações da amostra, diferenças de infraestrutura e o caráter preliminar da avaliação qualitativa. Resultados negativos do Qwen são discutidos sem serem ocultados.",
+    "avaliacao": "Experimento exploratório pertinente e com resultados quantitativos úteis. A avaliação qualitativa, porém, permanece incompleta e usa procedimentos diferentes entre modelos. A reprodução exige mais detalhes dos prompts, da seleção de exemplos e da inferência. O texto ainda mistura projeto futuro com pesquisa concluída e contém elementos de modelo não revisados.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 38–39 e 45–46; seções 3.3 e 4.6",
+        "O Qwen inclui notas-piloto e preliminares; o GPT tem pontuação por triagem heurística ainda sem inspeção humana completa.",
+        "Concluir a aplicação uniforme da rubrica às imagens e respostas, com critérios ancorados e, preferencialmente, dois avaliadores. Não comparar médias de procedimentos distintos como qualidade final; a ressalva atual é correta, mas não substitui a etapa pendente."
+      ],
+      [
+        "Alta",
+        "pp. 37–38; seções 3.1–3.2",
+        "A condição estruturada difere entre modelos; a amostra efetiva tem 50 imagens, dentro de uma divisão geral de 1.342 registros.",
+        "Disponibilizar prompts integrais, identificadores dos exemplos few-shot e das imagens avaliadas, e demonstrar que os exemplos e o desenvolvimento dos prompts ficaram fora do teste. Esclarecer quantos exemplos foram usados em cada condição."
+      ],
+      [
+        "Alta",
+        "pp. 40–43; resultados quantitativos",
+        "As diferenças são reportadas para dez imagens por classe e uma execução consolidada por condição.",
+        "Apresentar incerteza das métricas e comparação pareada por imagem, além de repetir inferências para estimar variabilidade. Restringir a conclusão às duas configurações observadas, como o próprio texto já recomenda."
+      ],
+      [
+        "Alta",
+        "pp. 19, 37–38; rótulos e exclusões",
+        "O código 5 é excluído por significado não confirmado, mas a quantidade excluída prometida na metodologia não aparece consolidada.",
+        "Documentar versão/origem do BRACOL, mapeamento de rótulos, quantidade removida por motivo e fluxo até as 50 imagens. Examinar com a documentação original a classe ambígua, sem atribuir significado por suposição."
+      ],
+      [
+        "Média",
+        "pp. 30 e 43–44; reprodutibilidade, tempo e custo",
+        "A fundamentação pede registro de versões e custos; os resultados mostram tempos e tokens, sem fechar o custo monetário ou toda a configuração local.",
+        "Informar snapshot do modelo de API, data, resolução, parâmetros, quantização, versões e hardware. Separar tokens de entrada/saída, custo por condição e tempo de carregamento/inferência. Não atribuir diferenças de latência apenas ao modelo."
+      ],
+      [
+        "Média",
+        "pp. 15–20, 37 e 46–50",
+        "Objetivos e método mantêm verbos no futuro, previsão de treino/validação/teste e CoT, enquanto a execução foi delimitada de outra forma.",
+        "Reescrever objetivos e método conforme o experimento realizado e explicitar o atendimento parcial da avaliação qualitativa. Usar consistentemente ‘análise visual estruturada’ quando não houver equivalência dos prompts."
+      ],
+      [
+        "Média",
+        "pp. 42–43 e 47; matrizes e Tabela 3",
+        "As matrizes são discutidas em contagens narrativas, mas falta uma apresentação matricial completa e fácil de conferir.",
+        "Mostrar as seis matrizes incluindo saída inválida; relacioná-las às métricas calculadas e apresentar uma tabela de erros por imagem em material suplementar."
+      ],
+      [
+        "Baixa",
+        "p. 37; pp. 45–47 e 51–52",
+        "O capítulo se chama ‘3 SEÇÃO’; a Tabela 4 aparece antes da Tabela 3 e várias referências estão incompletas.",
+        "Nomear o capítulo, renumerar tabelas e completar autoria, ano, título, veículo e identificadores das referências, conferindo Esgario (2020 no corpo e 2019 na lista). Fazer revisão gramatical final."
+      ]
+    ],
+    "perguntas": [
+      "A vantagem do few-shot permanece quando se controlam exemplos, formato de resposta e repetições?",
+      "Como concluir a avaliação C1–C4 sem favorecer um modelo por usar um procedimento de pontuação diferente?"
+    ],
+    "nota_tecnica": 7.2,
+    "nota_final": 7.6,
+    "ajuste": 0.4,
+    "arquivo": "Felipe _Santos_Model_TCC_Felipe_Cassimiro_dos_Santos.pdf",
+    "sha256": "2bb3213d12dd980c99a28d2e703b7e3c7c06e5eb5d844d8ded2dfbec463644e2"
+  },
+  {
+    "id": "Guilherme",
+    "ra": "G8354H0",
+    "aluno": "Guilherme Gouvêa Marrafon",
+    "titulo": "Desenvolvimento de sistema de monitoramento metabólico e predição glicêmica baseado em dados de sensores CGM",
+    "pontos": [
+      0.9,
+      1.15,
+      0.85,
+      1.8,
+      1.25,
+      1.15
+    ],
+    "meritos": "Implementação abrangente, pipeline temporal detalhado, segmentação de lacunas, comparação de modelos e testes de acesso e contingência. Explicita que a base pertence a um único perfil e que a estimativa nutricional e o protótipo possuem limitações.",
+    "avaliacao": "Boa entrega de engenharia e dados reais longitudinalmente organizados. Há, entretanto, problemas relevantes de validade experimental: escolha do modelo pelo teste, ausência de referência ingênua e comparação parcialmente assimétrica do ganho local. Os resultados estatísticos não demonstram eficácia clínica, e a calculadora nutricional exige validação própria para o escopo proposto.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 47, seção 3.4; p. 63, Tabela 3",
+        "O algoritmo com menor MAE nos 30% de teste é selecionado e salvo automaticamente.",
+        "Separar treino, validação para seleção e teste final intocado, ou empregar avaliação temporal externa. Explicitar a seleção já feita e repetir a estimativa sem reutilizar o teste para escolher o vencedor."
+      ],
+      [
+        "Alta",
+        "pp. 45–47; pré-processamento e janelas",
+        "A interpolação temporal antecede a divisão cronológica e utiliza pontos internos da série.",
+        "Demonstrar que nenhuma entrada usa leitura futura em relação ao instante de previsão, inclusive no preenchimento e na fronteira de treino/teste. Aplicar processamento causal e intervalo de separação compatível com o horizonte; a descrição atual deixa esse risco em aberto."
+      ],
+      [
+        "Alta",
+        "pp. 59 e 63–64; base e desempenho",
+        "O ‘Modelo Base Global’ é avaliado em um único perfil real, sem baseline de persistência.",
+        "Comparar com última glicose observada e extrapolação simples no mesmo teste. Distinguir modelo geral da aplicação de generalização entre pacientes; usar outros indivíduos e sessões externas para sustentar essa última hipótese."
+      ],
+      [
+        "Alta",
+        "pp. 65–66, seção 4.4",
+        "O MAE local é comparado no recorte de 904 amostras, mas o RMSE personalizado é confrontado com 20,30 mg/dL da avaliação global.",
+        "Recalcular ambos os modelos nos mesmos instantes e alvos, informar o RMSE global nesse recorte e documentar quando cada atualização incremental recebeu o alvo. Não concluir ausência de sobreajuste a partir dessa comparação isolada."
+      ],
+      [
+        "Alta",
+        "pp. 48–49 e 67; módulo nutricional e bolus",
+        "O teste confirma estrutura JSON e uma conta; o sistema pode usar estimativa generativa e plano de referência de contingência.",
+        "Avaliar erro dos nutrientes em refeições com referência conhecida e testar a propagação ao cálculo. Documentar a separação entre valores demonstrativos e valores usados no cálculo, revisão humana e cenários-limite. A conformidade de formato e uma conta correta não validam o módulo como apoio clínico."
+      ],
+      [
+        "Alta",
+        "pp. 44 e 59; anonimização e origem da base",
+        "Descartar cabeçalho é descrito como garantia de anonimização; a base também é chamada de pseudonimizada e contém datas exatas.",
+        "Distinguir supressão de identificadores, pseudonimização e anonimização, sem afirmar impossibilidade absoluta de associação. Descrever origem, autorização de uso e avaliação ética aplicável, além dos controles de acesso ao conjunto.",
+        "lgpd"
+      ],
+      [
+        "Média",
+        "p. 65, Tabela 4",
+        "Valores absolutos dos coeficientes lineares são apresentados como importância de seis atributos com unidades e dependências diferentes.",
+        "Apresentar sinais, escalas e dependência entre atributos; não interpretar magnitude bruta como importância comparável. Preferir análise de sensibilidade/ablação no teste ou outra medida adequada, discutindo colinearidade."
+      ],
+      [
+        "Média",
+        "pp. 59–63 e 66–67",
+        "19.120 leituras originam 19.738 janelas com registros complementares; os testes de contingência afirmam integridade sem mostrar reconciliação detalhada.",
+        "Fornecer fluxo de contagens e origem dos complementos, ausência de duplicatas e datas de corte. Documentar os casos de falha, transações, retorno ao PostgreSQL e verificação de registros. Em resultados clínicos, incluir erros por faixa e evento, evitando inferir confiança clínica só do MAE médio."
+      ]
+    ],
+    "perguntas": [
+      "Qual é o ganho sobre prever que a próxima glicose será igual à atual, num teste final que não participou da seleção?",
+      "Como comprovar que o personalizador só aprende com alvos já disponíveis antes de cada previsão?"
+    ],
+    "nota_tecnica": 7.1,
+    "nota_final": 7.5,
+    "ajuste": 0.4,
+    "arquivo": "Guilherme_Gouvêa Marrafon_TCC_DESENVOLVIMENTO_DE_SISTEMA_METABOLICO 2.pdf",
+    "sha256": "b685ccba12618d239d11e11bd015cc77548a2d59614de9666dd1d53877f3d0d6"
+  },
+  {
+    "id": "Iago",
+    "ra": "G792548",
+    "aluno": "Iago Pedreira Traldi",
+    "titulo": "Desenvolvimento de um aplicativo de apoio à execução de checklists aeronáuticos com interação por voz e inteligência artificial local — IA-Copilot",
+    "pontos": [
+      0.9,
+      1.15,
+      1.05,
+      1.5,
+      1.15,
+      1.25
+    ],
+    "meritos": "Delimita corretamente a simulação e não a confunde com segurança operacional. Documenta defeito de confirmação negativa, sua correção e testes de regressão. Distingue evidências observadas de testes apenas reportados; o roteiro e os critérios de reprodução são úteis.",
+    "avaliacao": "Protótipo pertinente à engenharia de software, com análise crítica e bom controle de alegações. A entrega final ainda carece de um pacote versionado que sustente as correções e os 44 testes reportados. A avaliação da voz e do assistente permanece muito pequena para caracterizar confiabilidade, mesmo em contextos variados de simulação.",
+    "apontamentos": [
+      [
+        "Alta",
+        "§§0163–0166 e §§0405–0406; seções 1.5 e 4.7",
+        "A versão final do código não foi disponibilizada na revisão descrita; 44 testes aprovados constam de relatórios do ambiente de desenvolvimento.",
+        "Anexar ou publicar a revisão final identificada por commit, dependências e testes, com logs de execução. A origem automatizada do relatório não é o problema; a pendência é a possibilidade de conferir a versão e reproduzir os resultados."
+      ],
+      [
+        "Alta",
+        "§§0296–0301 e §§0364–0365; seções 3.4 e 4.2",
+        "A correção é demonstrada por uma frase negativa e um comando afirmativo; os testes unitários tratam transcrições.",
+        "Separar erro do reconhecimento de áudio de erro da regra de classificação. Criar corpus de negações, perguntas, ambiguidades, repetições e interrupções, com falantes e ruídos variados; medir falsas confirmações e rejeições."
+      ],
+      [
+        "Alta",
+        "§§0309–0314 e §§0369–0370; consulta ao Phi-3",
+        "Há poucos exemplos de resposta correta, abstenção e complementação não rastreável.",
+        "Preparar conjunto de perguntas com referência documental, perguntas sem resposta e tentativas de desviar a instrução; avaliar fundamentação e abstenção. Disponibilizar prompt, parâmetros, versão fixa do modelo e saídas brutas."
+      ],
+      [
+        "Alta",
+        "§§0142, 0257–0258 e 0413–0415; dados da aeronave",
+        "O próprio texto registra o rótulo ‘Piper P-56C’ como inconsistente e informa ausência de conferência integral dos 96 itens.",
+        "Corrigir cadastro e interface e apresentar fonte, versão e rastreabilidade de cada item a documento de referência do caso simulado. Manter o caráter acadêmico sem exigir certificação aeronáutica para concluir este recorte de TCC."
+      ],
+      [
+        "Média",
+        "§§0321 e 0372–0396; tempos e CSV",
+        "A planilha sugere duração total menor que a chamada ao Ollama; cinco medições ocorreram sem controle completo de carga.",
+        "Inspecionar o CSV original, definir relógios e início/fim das métricas, automatizar sua coleta e repetir consultas com modelo frio e aquecido. A média descritiva atual não substitui caracterização de desempenho."
+      ],
+      [
+        "Média",
+        "§§0303, 0323 e 0367; persistência e implantação",
+        "Os testes observados são no Chrome; não abrangem corrupção, abas simultâneas e uso móvel offline.",
+        "Testar armazenamento indisponível, versão de dados alterada, reinicialização e isolamento de estado entre fases. Documentar a matriz de plataformas realmente suportadas e o comportamento quando a voz depende de rede."
+      ],
+      [
+        "Média",
+        "§§0217–0222; trabalhos relacionados",
+        "Os estudos relacionados incluem fundamentos de checklist, relatório de modelo e livro de experimentação, mas pouca comparação concreta com ferramentas semelhantes.",
+        "Comparar recursos e limitações com protótipos de checklist eletrônico e interfaces por voz, separando documentação técnica de evidência de pesquisa sobre o problema."
+      ],
+      [
+        "Baixa",
+        "§§0161–0164, 0325, 0358, 0407–0441",
+        "As ressalvas sobre certificação e limites reaparecem extensamente em várias seções.",
+        "Concentrar as limitações em pontos de referência e reduzir repetição. Reescrever trechos na voz do autor que realizou a pesquisa, esclarecendo quem inspecionou código, observou testes e produziu relatórios."
+      ]
+    ],
+    "perguntas": [
+      "Qual revisão final contém a correção de voz e os 44 testes, e como reproduzir sua execução?",
+      "Qual taxa de falsa confirmação você observa quando avalia áudio real em vez de apenas frases já transcritas?"
+    ],
+    "nota_tecnica": 7.0,
+    "nota_final": 7.4,
+    "ajuste": 0.4,
+    "arquivo": "Iago_Traldi_TCC_IA_COPILOT2.0.docx",
+    "sha256": "b3974d105f5aef2b8863599f5f92832690ae09d9290f5e3ceb5850adf519cc3c"
+  },
+  {
+    "id": "Jean",
+    "ra": "N070DJ1",
+    "aluno": "Jean Franchesco Guzdinskas D’andrea",
+    "titulo": "Sistema inteligente de controle financeiro pessoal com análise comportamental e recomendações personalizadas — Finanças Já",
+    "pontos": [
+      0.9,
+      1.1,
+      0.95,
+      1.65,
+      1.35,
+      1.25
+    ],
+    "meritos": "Aplicação integrada e ilustrada, mecanismo computacional de questionário explicitado e avaliação exploratória com cinco participantes. Distingue classificação de questionário de diagnóstico psicológico e informa que o modelo principal usa infraestrutura em nuvem, embora a integração Ollama seja local.",
+    "avaliacao": "O sistema entrega controle financeiro e interação contextualizada, com boa documentação funcional. O núcleo comportamental ainda depende de regras autorais sem validação de construto, e satisfação não demonstra que a personalização melhora decisões. O relato dos testes precisa ganhar rastreabilidade e a redação pode ser muito mais concisa.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 39–41, seção 3.5.1",
+        "Oito questões distribuem respostas entre quatro vieses; os limiares de 25% e 50% e a prioridade fixa de desempate são definidos pela aplicação.",
+        "Apresentar as questões, alternativas, origem e justificativa das regras. Explicar que percentuais composicionais não medem intensidade psicológica validada; testar estabilidade e relatar empates, evitando que a prioridade fixa crie predominância artificial."
+      ],
+      [
+        "Alta",
+        "pp. 57–59 e 70–71; personalização e objetivos",
+        "Enviar o perfil no contexto é usado como evidência de recomendação personalizada.",
+        "Comparar as mesmas consultas com e sem perfil, usando critérios de pertinência, correção e utilidade, preferencialmente com avaliação independente. Implementação da contextualização não comprova benefício da personalização."
+      ],
+      [
+        "Alta",
+        "pp. 48–49 e 63–68; avaliação com cinco participantes",
+        "O procedimento informa n e escalas, mas não detalha recrutamento, perfil, tarefas, duração e intervenção do autor.",
+        "Descrever protocolo e consentimento aplicável, disponibilizar instrumento e respostas anonimizadas por item. Informar critérios de seleção e possíveis vieses de conveniência; manter a média 9,6 como percepção desse grupo."
+      ],
+      [
+        "Alta",
+        "pp. 48 e 62–63; testes funcionais e chatbot",
+        "As consultas corretas são ilustradas, sem um conjunto de perguntas e critérios quantitativos consolidados.",
+        "Definir casos com referência calculada pelo sistema, períodos, ausência de dados e valores-limite. Medir correção numérica e fundamentação, separar cálculo determinístico de geração textual e registrar erros e repetições."
+      ],
+      [
+        "Média",
+        "pp. 34–37 e 46–47; integração e privacidade",
+        "Renda, gastos e perfil cognitivo compõem o contexto enviado ao modelo cloud.",
+        "Documentar fluxo e minimização por consulta, retenção e configuração do provedor, autorização por conta e tratamento de logs. Incluir testes de isolamento entre usuários e não inferir privacidade apenas da intermediação pelo backend."
+      ],
+      [
+        "Média",
+        "pp. 36–37; serviço de linguagem",
+        "São citados temperatura, top-p, limite de tokens e fallback, mas sem valores e ensaio consolidado.",
+        "Registrar configurações e modelo secundário, disponibilizar o prompt e medir latência, falha e qualidade em cada contingência. Evitar afirmar aumento de disponibilidade sem comparar cenários de falha controlados."
+      ],
+      [
+        "Média",
+        "p. 69 e pp. 70–74; comentário crítico e conclusão",
+        "Um participante considera as questões evidentes e o resultado pouco compatível; o texto mantém ‘identificação do perfil’ como objetivo contemplado.",
+        "Usar esse achado para revisar a validade do mecanismo, distinguindo executar a regra de identificar uma tendência real. Medir resultado decisório ou comportamental em estudo futuro, sem equipará-lo à opinião favorável."
+      ],
+      [
+        "Baixa",
+        "pp. 14–18, 63–74",
+        "Descrição da proposta, percepção positiva e limitações amostrais se repetem ao longo de muitas páginas.",
+        "Reduzir redundâncias, consolidar frequências em tabela e reservar a discussão para interpretação, contrapontos e implicações. Tornar mais direta a pergunta de pesquisa e o diferencial frente a sistemas semelhantes."
+      ]
+    ],
+    "perguntas": [
+      "O que justifica chamar de intensidade de viés a fração de escolhas num questionário de alternativas concorrentes?",
+      "Que diferença mensurável aparece nas recomendações quando o perfil comportamental é retirado do prompt?"
+    ],
+    "nota_tecnica": 7.2,
+    "nota_final": 7.6,
+    "ajuste": 0.4,
+    "arquivo": "Jean _Franchesco_TCC_Jean.pdf",
+    "sha256": "1aa6d0dac020f6ae4f7aea8a3dcf86a74d508b6ca39b43e30e199c56e4a6ce5a"
+  },
+  {
+    "id": "Leonardo",
+    "ra": "N092394",
+    "aluno": "Leonardo Testa de Miranda",
+    "titulo": "SelfHosted: plataforma educacional para introdução à hospedagem própria de serviços",
+    "pontos": [
+      0.95,
+      1.3,
+      1.2,
+      1.8,
+      1.7,
+      1.35
+    ],
+    "meritos": "Arquitetura e responsabilidades bem definidas; distingue aprendizado autodeclarado do estado real dos serviços. Apresenta comparação documental equilibrada, testes técnicos com limites explícitos e caso exploratório com instrumentos e registros nos apêndices. Trata ameaças à validade com maturidade.",
+    "avaliacao": "Trabalho consistente e criterioso, com contribuição de integração bem delimitada e boa rastreabilidade. O caso único não comprova eficácia pedagógica, como o próprio texto reconhece. Para consolidar a entrega, é necessário congelar a revisão avaliada e executar os percursos operacionais mais críticos em ambientes reais, sobretudo recuperação e instalação em máquinas limpas.",
+    "apontamentos": [
+      [
+        "Alta",
+        "§§0208–0210 e 0562–0563; metodologia e limitações",
+        "O estado examinado contém mudanças posteriores ao commit-base; testes de outubro não validam integralmente o estado posterior.",
+        "Publicar uma revisão final identificada, com manifesto de artefatos e matriz teste–versão–resultado. Reexecutar os testes afetados pelas alterações, sem somar suítes sobrepostas."
+      ],
+      [
+        "Alta",
+        "§§0505–0539; seção 4.2, Quadro 7",
+        "Há serviços reais testados em WSL, receitas simuladas e cenários ainda não executados em Ubuntu Desktop ou Windows limpos.",
+        "Priorizar uma matriz mínima real de instalação, autorização, reinício, retomada e remoção em cada sistema. Reportar claramente quais dos doze serviços foram homologados nessa revisão; não é necessário alegar cobertura universal."
+      ],
+      [
+        "Alta",
+        "§§0452–0455 e 0536–0539; recuperação",
+        "Os guias de recuperação foram conferidos estruturalmente, sem execução documentada nos doze serviços reais.",
+        "Executar pelo menos um ensaio completo de perda e restauração por tipo de persistência relevante, incluindo banco e arquivos, em ambiente isolado. Registrar integridade recuperada, versões e pré-condições; copiar uma amostra não valida restauração integral."
+      ],
+      [
+        "Alta",
+        "§§0211–0213, 0542–0547 e 0560–0561; caso único",
+        "O participante tinha experiência com ajuda e WSL preparado; o mesmo autor observou e pontuou os conceitos.",
+        "Ampliar a coleta para perfis realmente iniciantes, acrescentar avaliação independente das respostas e uma medida posterior de retenção/transferência. Preservar a descrição atual de caso exploratório sem atribuir causalidade à passagem de 5 para 9."
+      ],
+      [
+        "Média",
+        "§§0543–0548 e Apêndice B, B.13–B.14",
+        "T08 foi parcial, T09 não foi praticada e foram identificados pontos de interface e instrução a corrigir.",
+        "Vincular cada dificuldade a alteração concreta e realizar nova sessão após a revisão. Manter os denominadores e tempos separados como no relato atual, registrando versões reais dos programas no momento da coleta."
+      ],
+      [
+        "Média",
+        "§§0325–0326 e 0447–0451; aplicativos locais",
+        "A instalação usa permissões administrativas, artefatos em prévia e validação por hash; não há assinatura de editor registrada.",
+        "Explicitar o modelo de ameaças e testar validação de caminhos, receitas adulteradas, falhas de download e remoção com dados. Definir origem confiável e atualização dos artefatos antes de ampliar a distribuição, distinguindo integridade de autenticidade."
+      ],
+      [
+        "Média",
+        "§§0336–0338 e 0501; recomendação e testes",
+        "A recomendação determinística usa respostas explícitas e não mede recursos do computador.",
+        "Apresentar a tabela de decisões e casos incompatíveis, justificar a sugestão-padrão e testar casos de fronteira com requisitos desatualizados. Avaliar se usuários compreendem as justificativas e as limitações da indicação."
+      ],
+      [
+        "Baixa",
+        "§§0208–0213, 0501–0506 e 0559–0571",
+        "A documentação temporal e as ressalvas são precisas, mas reaparecem de forma extensa.",
+        "Concentrar o histórico de versões e limitações em quadros/apêndices e tornar a discussão mais sintética. Conferir a apresentação visual do título, cuja extração junta palavras, antes de alterar a formatação."
+      ]
+    ],
+    "perguntas": [
+      "Qual conjunto mínimo de testes reais daria confiança para disponibilizar uma revisão final dos instaladores?",
+      "Como avaliar retenção e autonomia sem confundir familiaridade com as perguntas e aprendizagem transferível?"
+    ],
+    "nota_tecnica": 8.3,
+    "nota_final": 8.7,
+    "ajuste": 0.4,
+    "arquivo": "Leonardo_Testa De Miranda_TCC_Selfhosted.docx",
+    "sha256": "a5e4720f006f02c33d3a5b01fd71db9274b85cb3503f2d2ec73cbdf55051de5a"
+  },
+  {
+    "id": "Lucas",
+    "ra": "N248076",
+    "aluno": "Lucas Juny Murad",
+    "titulo": "Inclusão digital e promoção da saúde: desenvolvimento de um aplicativo para idosos em academias",
+    "pontos": [
+      0.9,
+      1.05,
+      1.0,
+      1.65,
+      1.5,
+      1.1
+    ],
+    "meritos": "Problema social pertinente e implementação com perfis de aluno/professor, voz e persistência. Apresenta estudo de tarefa com 60 participantes e comparação exploratória de frequência cardíaca com referência, em vez de limitar os resultados a capturas de tela.",
+    "avaliacao": "Há esforço relevante de avaliação com público real e resultados promissores de acesso à interface. O desenho, contudo, não isola o efeito da voz do aprendizado na repetição, e a avaliação fisiológica se restringe a duas pessoas. A descrição metodológica, a conferência numérica e as conclusões sobre saúde e cognição precisam de maior precisão.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 25 e 46–50; teste de interface e voz",
+        "O grupo de 71–80 anos repete a tarefa, passando de 70% de conclusão para 100% com voz.",
+        "Controlar a ordem e a familiaridade com a tarefa, por contrabalanceamento ou grupos comparáveis. Apresentar dados pareados, tentativas, tempo e intervenção; evitar atribuir toda a melhora exclusivamente à voz ou chamá-la de significativa sem análise correspondente."
+      ],
+      [
+        "Alta",
+        "pp. 19–20, 25 e 46; participantes e procedimento",
+        "Há três grupos de vinte pessoas, incluindo faixa de 51–60 anos, mas faltam critérios e perfil detalhado de seleção.",
+        "Descrever recrutamento, experiência digital, condições relevantes, aparelhos, duração, protocolo de ajuda e consentimento/avaliação ética aplicável. Justificar o grupo comparativo de 51–60 anos sem tratá-lo integralmente como público idoso."
+      ],
+      [
+        "Alta",
+        "pp. 46–49; percentuais de auxílio",
+        "Os percentuais de ajuda usam apenas quem concluiu; na p. 49 a passagem de 65% para 57% é descrita como queda de 12 pontos.",
+        "Informar contagens e denominadores em todas as medidas. Corrigir para aproximadamente 8 pontos percentuais nessa comparação e distinguir queda percentual de pontos percentuais; mostrar também sucesso sem ajuda sobre todos os vinte participantes."
+      ],
+      [
+        "Alta",
+        "pp. 51–53 e 55; medições cardíacas",
+        "A p. 52 afirma que as demais diferenças ficaram abaixo de cinco, mas a Figura 33 mostra 100 versus 94; a conclusão registra duas diferenças de seis.",
+        "Reconciliar texto e vinte pares medidos. Apresentar tabela e MAE com unidade bpm, viés e limites de concordância adequados a medidas repetidas, modelo do instrumento de referência e dos celulares. O objetivo de ±5 não foi atendido em todos os casos."
+      ],
+      [
+        "Alta",
+        "pp. 40–41 e 51; estimativa pela câmera",
+        "O algoritmo é descrito genericamente como variação do vermelho do dedo.",
+        "Detalhar aquisição, frequência de amostragem, janela, filtros, detecção de picos, rejeição por movimento e critérios de sinal válido. Ampliar a avaliação para pessoas e aparelhos distintos antes de generalizar precisão."
+      ],
+      [
+        "Média",
+        "pp. 17 e 36–39; testes cognitivos",
+        "Jogos de memória, atenção e reflexo são implementados com intenção de estimular capacidades cognitivas, sem avaliação desse efeito.",
+        "Distinguir tarefas lúdicas de instrumentos de avaliação cognitiva e justificar os parâmetros com literatura. Não inferir melhora cognitiva do desempenho no jogo nem atribuir limitações uniformes a todas as pessoas idosas."
+      ],
+      [
+        "Média",
+        "pp. 30 e 44; armazenamento e segurança",
+        "O texto passa de proteção de senha por hash para afirmações gerais de segurança dos dados.",
+        "Especificar autorização aluno–professor, proteção de transporte, retenção e isolamento dos históricos locais. Demonstrar testes de acesso cruzado; hash de senha não comprova proteção de todos os dados pessoais."
+      ],
+      [
+        "Média",
+        "p. 6 e pp. 54–56; resumo e conclusão",
+        "O resumo se concentra em motivação e funções, e a conclusão usa ‘provando’ efetividade de inclusão.",
+        "Reescrever o resumo com método, amostras, resultados e limites. Restringir conclusões a uma tarefa de navegação e ao ensaio exploratório, deixando qualidade de vida, adesão e benefícios cognitivos para estudo futuro."
+      ]
+    ],
+    "perguntas": [
+      "Como separar o efeito da voz do efeito de repetir uma tarefa que os participantes já conheciam?",
+      "Quais resultados permanecem quando o sucesso sem ajuda usa como denominador todos os participantes de cada grupo?"
+    ],
+    "nota_tecnica": 7.2,
+    "nota_final": 7.6,
+    "ajuste": 0.4,
+    "arquivo": "Lucas_Juny Murad_TCC Final - Lucas Juny Murad.pdf",
+    "sha256": "aefb089673314ad90c99a292d3c6a8aa2943bd92659ae9fbc78ea4a9e5f4f96c"
+  },
+  {
+    "id": "Murilo",
+    "ra": "G76BHE4",
+    "aluno": "Murilo Cesar Zerbato Aleixo",
+    "titulo": "Sistema inteligente de avaliação e gestão do conhecimento operacional com suporte de inteligência artificial — CapacitaCorp",
+    "pontos": [
+      0.95,
+      1.2,
+      1.1,
+      1.75,
+      1.55,
+      1.25
+    ],
+    "meritos": "Fluxo de avaliação com decisão humana final, cenário simulado bem caracterizado, notas de referência definidas antes da execução e dados individuais no apêndice. Mostra divergências no limiar de aprovação e problemas reais de latência e cota, com preservação das respostas.",
+    "avaliacao": "Entrega sólida de integração e experimento exploratório de correção automática. A nota de referência ainda é o julgamento do mesmo autor que criou respostas e perfis; a elevada correlação é favorecida pela amplitude entre respostas extremas. O estudo sustenta funcionamento e aproximação às notas autorais, mas não certeza de aprendizagem ou retenção de conhecimento organizacional.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 20–21 e 50–52; referência e concordância",
+        "Respostas e notas esperadas foram criadas pelo mesmo autor; 34 avaliações incluem observações do mesmo colaborador e treinamento.",
+        "Adicionar avaliadores independentes, rubrica por pergunta e concordância entre humanos. Examinar os casos parcialmente corretos e a dependência entre avaliações, em vez de tratar 34 registros como observações humanas independentes."
+      ],
+      [
+        "Alta",
+        "pp. 50–52, Quadros 5–6; p. 64–65, Apêndice B",
+        "Pearson 0,992 é associado à concordância; o erro médio com sinal de −0,9 é usado para sugerir ausência de tendência.",
+        "Separar associação de concordância e viés médio de erros por perfil. Acrescentar intervalos, distribuição dos erros e matriz de aprovação; os dois erros próximos de 70 já mostram por que correlação alta não assegura decisão correta."
+      ],
+      [
+        "Alta",
+        "pp. 45–47 e 55; RAG",
+        "Quatro documentos produzem doze trechos; recuperam-se seis por consulta, sem comparação com outra condição.",
+        "Avaliar recuperação de evidências, restrição por setor e fidelidade do feedback; comparar com contexto integral e sem recuperação. Registrar modelo de embeddings, parâmetros, prompts e identificador exato da API, além do nome ‘Gemini 3.8 Flash’."
+      ],
+      [
+        "Alta",
+        "pp. 53–55; latência e custo",
+        "Há 21 de 112 respostas acima de dois minutos e quatro acima de seis, enquanto o texto descreve retorno ‘praticamente na hora’ e viabilidade paga por estimativa de caracteres.",
+        "Reportar cauda de latência, falhas, tentativas e denominadores. Usar tokens efetivamente faturáveis e preços datados para uma análise de sensibilidade; custo pago e estabilidade não foram validados pelo ensaio gratuito."
+      ],
+      [
+        "Alta",
+        "pp. 14 e 57–58; problema e conclusão",
+        "A pergunta busca ‘certeza’ de compreensão, e a conclusão fala em verificar aprendizado com rapidez e fundamentação.",
+        "Reformular o alcance para sugestão de nota em respostas sintéticas e manutenção do fluxo. Aprendizagem, uso do conhecimento no trabalho e retenção organizacional exigem avaliação própria com pessoas e tarefas reais."
+      ],
+      [
+        "Média",
+        "pp. 34–35; dados e consentimento",
+        "O texto associa transferência internacional a consentimento específico e apresenta a revisão pelo líder como resposta geral à LGPD.",
+        "Corrigir a afirmação genérica de que a transferência internacional exige sempre consentimento específico: o art. 33 da LGPD prevê hipóteses distintas, sendo o consentimento uma delas. Indicar o mecanismo aplicável ao caso e separar termo aceito de conformidade completa. Documentar minimização, retenção, acesso e fluxo para terceiros.",
+        "lgpd"
+      ],
+      [
+        "Média",
+        "pp. 47–48 e 54–56; falhas e implantação",
+        "Preservação de respostas é observada, mas reavaliações e mensagens não fazem parte do cenário; há dois backends com registros dependentes.",
+        "Testar consistência após falha entre serviços, reenvio idempotente, alteração de documento durante avaliação e restauração de backup. Incluir reavaliação e mensagens na matriz ou marcá-las como não validadas."
+      ],
+      [
+        "Baixa",
+        "pp. 18–21 e 22–24; metodologia e fundamentação",
+        "Vários procedimentos permanecem redigidos no futuro, embora os resultados já tenham sido executados.",
+        "Atualizar os tempos verbais, documentar seleção da literatura e reforçar estudos específicos de correção automática e RAG, além das referências gerais de treinamento e desenvolvimento."
+      ]
+    ],
+    "perguntas": [
+      "Qual seria a concordância da IA com dois líderes independentes em respostas parcialmente corretas?",
+      "Como demonstrar que a recuperação vetorial melhora a correção em relação ao contexto integral dos quatro documentos?"
+    ],
+    "nota_tecnica": 7.8,
+    "nota_final": 8.2,
+    "ajuste": 0.4,
+    "arquivo": "Murilo_Aleixo_SIAGCOSIA.pdf",
+    "sha256": "7d9dfb3c7653a87330a44e07c7d60058b7aff42630bca5ac8bc8ea8706466b79"
+  },
+  {
+    "id": "Rafael Lucas",
+    "ra": "G797752",
+    "aluno": "Rafael Lucas Segal Ramos",
+    "titulo": "Modernize: sistema web integrado para gestão fiscal e monitoramento empresarial",
+    "pontos": [
+      0.9,
+      1.1,
+      1.0,
+      1.7,
+      1.3,
+      1.3
+    ],
+    "meritos": "Integração fiscal de complexidade relevante, com relato de rejeições e correções, separação de módulos e proteção criptográfica dos certificados. Apresenta emissão aceita em produção como evidência concreta e reconhece a ausência de persistência/consulta posterior dos documentos.",
+    "avaliacao": "A principal contribuição técnica está demonstrada por um fluxo de emissão concluído. Isso não equivale à validação da abrangência tributária, da proteção de múltiplas contas ou dos ganhos de produtividade pretendidos. A monografia deve consolidar o protocolo de testes e delimitar o que significa gestão e monitoramento enquanto o ciclo documental permanece incompleto.",
+    "apontamentos": [
+      [
+        "Alta",
+        "§§0429–0433 e §§0475–0484; testes e validação",
+        "A emissão bem-sucedida é descrita, sem quantidade consolidada de tentativas, versões de leiaute e diversidade de situações fiscais.",
+        "Apresentar matriz de casos, datas, ambiente, versão dos esquemas, retorno esperado e observado, com evidências expurgadas de dados pessoais. Ampliar testes em ambiente restrito para rejeições e situações-limite; uma emissão demonstra um caminho, não cobertura geral."
+      ],
+      [
+        "Alta",
+        "§0419; seção 3.6.3",
+        "A inclusão de finNFSe é desabilitada temporariamente após rejeição por posição no XML.",
+        "Explicar a regra do leiaute versionado que define presença e posição do elemento. Acrescentar validação local por XSD e regressão dos casos pertinentes, evitando transformar uma remoção que resolveu um caso em regra universal."
+      ],
+      [
+        "Alta",
+        "§§0455–0461 e §0489; limitações",
+        "NFS-e e XML retornados ainda não são persistidos; consulta e cancelamento estão pendentes.",
+        "Definir o mínimo de rastreabilidade do fluxo e tratar resposta incerta, timeout após aceitação, reenvio e consulta de situação. Demonstrar como evitar duplicação e perda de evidência da emissão; registrar atendimento parcial do ciclo de gestão documental."
+      ],
+      [
+        "Alta",
+        "§§0376–0377 e §0412; certificados A1",
+        "São informadas duas chaves mestras e uso de AES-256-GCM em memória.",
+        "Documentar geração e unicidade do nonce, tag de autenticação, vínculo ao registro, rotação, backup de chaves e exclusão de temporários/logs. Testar certificado inválido, senha errada, adulteração e expiração; armazenar no banco não é automaticamente mais seguro sem esse conjunto."
+      ],
+      [
+        "Alta",
+        "§0333 e §§0465–0468; autenticação e isolamento",
+        "Validação do JWT é descrita como garantia de que cada conta acessa apenas suas empresas.",
+        "Separar autenticação de autorização por recurso. Testar acesso cruzado a empresa, certificado e emissão, com identificadores alterados; detalhar duração, revogação e armazenamento do token."
+      ],
+      [
+        "Média",
+        "§§0212, 0219, 0234–0235 e 0497–0501",
+        "O problema promete centralizar operações e reduzir acesso a portais, mas o levantamento e o ganho operacional não são medidos.",
+        "Descrever como as dificuldades foram levantadas e os critérios de comparação com integrações comerciais, com data e configuração. Delimitar a conclusão à viabilidade técnica; medir tempo, erros e usabilidade com contadores em estudo posterior."
+      ],
+      [
+        "Média",
+        "§§0340–0369; modelagem",
+        "Há lista extensa de tabelas e uma consulta ao information_schema, sem apresentar o resultado nem os relacionamentos centrais.",
+        "Incluir modelo entidade-relacionamento e restrições entre usuário, empresa, tomador, certificado e documento. Identificar origem/versão das tabelas fiscais e o que já é utilizado no fluxo entregue."
+      ],
+      [
+        "Baixa",
+        "§§0427–0433, 0435–0461 e 0462–0501; organização",
+        "Problemas, resultados e limitações reaparecem em capítulos sucessivos.",
+        "Consolidar os testes e reservar a discussão para interpretar alcance e limitações. Uniformizar as entradas e chamadas institucionais das referências e reduzir descrições genéricas da stack."
+      ]
+    ],
+    "perguntas": [
+      "Como recuperar o estado de uma DPS se a SEFIN a aceita, mas a conexão cai antes de o sistema receber a resposta?",
+      "Que testes comprovam que uma conta não consegue usar o certificado de uma empresa pertencente a outra conta?"
+    ],
+    "nota_tecnica": 7.3,
+    "nota_final": 7.7,
+    "ajuste": 0.4,
+    "arquivo": "Rafael Lucas_Segal Ramos_TCC Monografia -  Rafael G79775-2.docx",
+    "sha256": "e74d6182bfa99ebb6626908c74321ccd52dd240c0235750a0ccb80397fdcbde8"
+  },
+  {
+    "id": "Ricardo",
+    "ra": "G862AB6",
+    "aluno": "Ricardo Teixeira Leme Braguim",
+    "titulo": "Sistema de monitoramento de qualidade da água em pesqueiro utilizando sensores IoT e plataforma flutuante com alimentação fotovoltaica",
+    "pontos": [
+      0.9,
+      1.0,
+      0.75,
+      1.55,
+      0.95,
+      1.15
+    ],
+    "meritos": "Protótipo físico instalado, integração de quatro unidades e tratamento explícito de leituras inválidas. A distinção entre sensor ativo e medição válida é um mérito. Declara limitações de calibração e diferencia parte do ensaio em campo de parte em bancada.",
+    "avaliacao": "A cadeia de aquisição e comunicação foi demonstrada, mas a medição de qualidade da água ainda não está validada metrologicamente. Há inconsistências importantes de contagem, comparação de frequência e dimensionamento energético. As conclusões sobre precisão, autonomia e vantagem frente ao monitoramento manual precisam ser revistas antes de sustentar a proposta integral.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 25 e 48, seção 6.3; p. 49",
+        "pH usa ponto estimado e turbidez não foi comparada com padrão; ainda assim o texto prevê registro preciso e vantagens de precisão.",
+        "Calibrar e comparar com instrumentos/padrões de referência, documentando curva, repetibilidade e deriva. Enquanto isso, tratar os canais como sinais relativos da integração e não como valores aptos a embasar alertas absolutos de qualidade da água."
+      ],
+      [
+        "Alta",
+        "p. 47, Tabela 9 e parágrafo seguinte",
+        "Uma leitura a cada 63 segundos é descrita como cerca de trinta vezes a coleta manual duas vezes ao dia.",
+        "Corrigir a conta: 86.400/63 ≈ 1.371 leituras por dia, ou cerca de 686 vezes duas coletas, se as unidades forem equivalentes. Definir se o intervalo é por canal, pacote ou linha conjunta antes de comparar."
+      ],
+      [
+        "Alta",
+        "p. 47, Tabela 9",
+        "Os quatro acumulados somam 7.065, enquanto o total da série é 2.758; há ainda 1.359 leituras nas últimas 24 horas e interrupção anterior.",
+        "Explicar janelas e unidades de contagem, início/fim exatos e consulta de extração. Apresentar uma série por canal com disponibilidade e perdas; acumulados com períodos diferentes não sustentam por si um ensaio contínuo sincronizado."
+      ],
+      [
+        "Alta",
+        "pp. 40–41, seção 5.4; pp. 49 e 51",
+        "O texto estima 5 Wh/dia, geração de 120 Wh/dia e autonomia de cerca de dez horas sem reconciliar essas grandezas.",
+        "Refazer o orçamento com potência, tensão, ciclo de trabalho, reguladores, controlador e capacidade útil da bateria. A bateria nominal armazena 12 × 7,2 = 86,4 Wh; explicitar perdas e profundidade de descarga e medir consumo/estado de carga em ciclos diurnos e noturnos."
+      ],
+      [
+        "Alta",
+        "p. 46, seção 6.1; pp. 48–52",
+        "Temperatura e TDS ficaram na plataforma, enquanto pH e turbidez operaram em recipiente na bancada.",
+        "Restringir a conclusão de campo aos canais efetivamente expostos ao ambiente. Realizar ensaio conjunto prolongado, registrando manutenção, incrustação, vedação, conectividade e comparação manual simultânea prometida no objetivo g da p. 15."
+      ],
+      [
+        "Média",
+        "pp. 33–36 e 43; interfaces e especificações",
+        "São informadas saídas analógicas até 5 V/4,5 V e alimentação dos microcontroladores, mas falta esquema elétrico completo.",
+        "Mostrar pinagem, condicionamento/divisores, tensões efetivas no ADC e aterramento, apoiados nos datasheets dos componentes concretos. Distinguir resolução de exatidão e justificar o conjunto de temperatura pela incerteza exigida, não apenas pela resolução."
+      ],
+      [
+        "Média",
+        "pp. 24–25 e 44; armazenamento, notificações e segurança",
+        "Armazenamento offline, sincronização e meios de alerta são descritos sem ensaios correspondentes consolidados.",
+        "Indicar o que foi implementado por unidade e testar desconexão, buffer cheio, reenvio, deduplicação e alerta. Explicitar autenticação do dispositivo e validação TLS; evitar garantias absolutas de segurança e completude."
+      ],
+      [
+        "Média",
+        "pp. 18–21, 26 e 48–52",
+        "Faixas de manejo e limites normativos se sobrepõem; o custo listado cobre componentes, e o texto conclui acessibilidade e vantagem operacional.",
+        "Distinguir configurações de manejo por espécie dos limites normativos citados e explicar conflitos de faixa. Incluir hospedagem, calibração, manutenção e estrutura no custo ou delimitar o total; reduzir conclusões não medidas e acrescentar procedimento metodológico de avaliação."
+      ]
+    ],
+    "perguntas": [
+      "Como conciliar 5 Wh/dia, bateria de 86,4 Wh e dez horas de autonomia, considerando todas as perdas?",
+      "Qual evidência comprova que os alertas de pH e turbidez correspondem à água real enquanto a calibração está pendente?"
+    ],
+    "nota_tecnica": 6.3,
+    "nota_final": 6.7,
+    "ajuste": 0.4,
+    "arquivo": "Ricardo _Teixeira Leme Braguim_TCC_Ricardo_Teixeira_Leme_Braguim.pdf",
+    "sha256": "b36b2728f6631fe04cd7feb4796ec1f7eb59224255190bb73e5f593566d7ea09"
+  },
+  {
+    "id": "Tiago",
+    "ra": "G76AHF6",
+    "aluno": "Tiago do Carmo Geraldino",
+    "titulo": "Controle semafórico adaptativo e monitoramento de tráfego com visão computacional",
+    "pontos": [
+      0.9,
+      1.15,
+      0.9,
+      1.65,
+      1.1,
+      1.1
+    ],
+    "meritos": "Integra vídeo público, detecção, rastreamento, contagem e simulador. Apresenta referência manual e reconhece que os ganhos são simulados; a conclusão distingue razão de contagens de métricas completas e confiança interna de acerto independente.",
+    "avaliacao": "Protótipo técnico interessante, com adaptação ao enquadramento e avaliação inicial. A principal fragilidade está na validade da simulação e na consolidação numérica: critérios de fluxo, tempos, ponderação e diferenças entre planos precisam ser reconciliados. A redução de 9,07% é uma saída condicionada do simulador e ainda não constitui uma estimativa robusta de benefício ao cruzamento.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 39–40; sessão e Tabela 2",
+        "A sessão tem 394 minutos/4.559 veículos, a tabela soma 393/4.546 e 10h28–17h06 equivale a 398 minutos.",
+        "Reprocessar o CSV bruto, distinguir tempo corrido de tempo válido, identificar os registros excluídos e recalcular todos os agregados. A ressalva da divergência é correta, mas a consolidação precisa ser encerrada para a defesa."
+      ],
+      [
+        "Alta",
+        "p. 40, Tabela 2; faixa de alto fluxo",
+        "A faixa ≥15 veículos/min tem 165 minutos e 2.409 veículos, média de 14,6 veículos/min.",
+        "Explicar se o limiar usa outra janela ou variável. Se for a contagem por minuto da própria tabela, o mínimo seria 2.475 veículos; rever a classificação e os resultados por faixa."
+      ],
+      [
+        "Alta",
+        "pp. 33–34; parametrização e espera",
+        "O plano fixo usa vermelho de 35 s e o adaptativo base de 30 s; só a aproximação observada tem ganho reportado.",
+        "Separar o efeito da mudança de parâmetros do efeito adaptativo. Comparar planos calibrados sob restrições equivalentes, modelar a demanda concorrente e pedestres e reportar espera total, filas residuais e justiça entre aproximações."
+      ],
+      [
+        "Alta",
+        "pp. 32–34; chegadas e cálculo de fila",
+        "Veículos que cruzam a linha no vídeo alimentam a fila simulada; o acúmulo de espera é descrito apenas durante sinal fechado.",
+        "Definir se a linha mede chegadas independentes ou saídas já reguladas pelo semáforo real, evitando reutilizar um fluxo censurado como demanda. Contabilizar espera enquanto há fila, inclusive na descarga do verde, e tratar veículos restantes ao final da janela."
+      ],
+      [
+        "Alta",
+        "p. 38 e pp. 40–41; métricas",
+        "A Tabela 1 chama de acurácia a razão entre totais e mostra erro absoluto com sinal; o resultado geral de espera não explicita ponderação.",
+        "Renomear a razão de contagem de forma consistente com a conclusão; usar pareamento de veículos para precisão/revocação e erros por classe. Informar se as médias são ponderadas por minuto ou por veículo e recalcular o ganho com valores não arredondados."
+      ],
+      [
+        "Média",
+        "pp. 30–32 e 43; semáforo de pedestres",
+        "A regra mapeia cores e estados piscantes para fases veiculares; o índice 79% é interno à autocalibração.",
+        "Conferir a correspondência no cruzamento estudado com estados de referência rotulados, incluindo transições e ausência de sinal. Medir atraso e matriz de confusão; documentar comportamento quando a inferência é inconclusiva."
+      ],
+      [
+        "Média",
+        "pp. 25–27 e 38–42; reprodução e robustez",
+        "Há três trechos de referência e uma sessão longa, mas falta pacote consolidado de entradas e configuração final.",
+        "Disponibilizar trechos permitidos/identificadores, anotações, CSV, commit, versões, hardware e parâmetros; repetir em condições distintas e analisar sensibilidade à taxa de saturação, contagem e perdas de vídeo."
+      ],
+      [
+        "Baixa",
+        "pp. 28–34, 40 e 47–49",
+        "Há sintaxe Markdown/LaTeX literal, duas seções 3.3, ‘Autocalibrarão’ e alto fluxo descrito como ‘momentos de menor fluxo’.",
+        "Revisar a exportação e os títulos, corrigir o trecho contraditório e conferir as referências e seus metadados. Apresentar as equações em formato legível no documento final."
+      ]
+    ],
+    "perguntas": [
+      "A linha virtual mede demanda antes da fila ou veículos que o semáforo real já liberou?",
+      "O ganho permanece se os planos tiverem condições equivalentes e a espera da via transversal também for contabilizada?"
+    ],
+    "nota_tecnica": 6.8,
+    "nota_final": 7.2,
+    "ajuste": 0.4,
+    "arquivo": "Tiago _Geraldino_TCC-SEMAFORO-ADAPTATIVO-TIAGO-GERALDINO.pdf",
+    "sha256": "e9123b6f7c12289c0735c43a473813f81a66e9d151abe103df76fabc763c65af"
+  },
+  {
+    "id": "Vinícius",
+    "ra": "F3520C5",
+    "aluno": "Vinícius Araujo de Freitas",
+    "titulo": "Compartilhaê: plataforma web distribuída para doação de alimentos entre pessoas físicas",
+    "pontos": [
+      0.95,
+      1.3,
+      1.2,
+      1.85,
+      1.75,
+      1.3
+    ],
+    "meritos": "Requisitos ligados a obstáculos concretos, boa fundamentação, testes de concorrência com PostgreSQL real e tratamento de reservas parciais. A camada distribuída e sua recuperação são descritas sem ocultar o banco compartilhado. Há publicação documentada, cenário completo e limites claros sobre impacto social ainda não medido.",
+    "avaliacao": "Uma das entregas mais consistentes de engenharia aplicada da turma, com evidência funcional relevante e arquitetura explicada. O alcance de tolerância a falhas ainda é limitado por dependências compartilhadas; a confiabilidade de identidade e as métricas de impacto precisam de maior cuidado conceitual. A existência de 171 testes é evidência útil, mas o mérito está nos cenários exercitados, não na contagem isolada.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 37 e 41; eventos e falhas",
+        "O evento é gravado no PostgreSQL e publicado no Redis; o teste cobre queda de um nó, mantendo banco e Redis disponíveis.",
+        "Documentar atomicidade entre gravação e publicação, recuperação de evento não publicado, atualização do cursor e processamento idempotente. Testar queda do Redis, reinício durante consumo e eventos duplicados; um eventId sozinho não demonstra idempotência dos efeitos."
+      ],
+      [
+        "Alta",
+        "pp. 37–38 e 42; infraestrutura",
+        "Os nós compartilham PostgreSQL e Redis, e todos os serviços/backup estão na mesma VPS.",
+        "Delimitar tolerância à queda da instância de API, distinguindo-a de disponibilidade da plataforma. Testar recuperação das dependências e restauração do banco; acrescentar cópia externa e objetivos de recuperação antes de sustentar operação resiliente em escala."
+      ],
+      [
+        "Alta",
+        "pp. 39–42; testes e cenário",
+        "Há bom teste real de concorrência, mas o fluxo de navegador foi manual e o ensaio usa quatro perfis fictícios.",
+        "Acrescentar jornadas reproduzíveis de reserva parcial, cancelamento, expiração e liberação de contato em dois nós, com maior concorrência e medição de latência/erros. Identificar commit e logs da suíte final e separar demonstração de escalabilidade de teste funcional."
+      ],
+      [
+        "Alta",
+        "p. 40 e pp. 42–44; métricas de impacto",
+        "O painel soma ‘4,5 unidades de medida’ de itens distintos.",
+        "Separar contagens por unidade e massa com conversões documentadas; não somar pés, kg e pacotes como quantidade física única. Distinguir itens reservados, retirados e alimento efetivamente aproveitado; avaliar impacto com usuários reais."
+      ],
+      [
+        "Média",
+        "pp. 15, 27, 36 e 43; identidade e confiança",
+        "CPF, nome e códigos de contato são associados a garantir que as pessoas são quem dizem ser.",
+        "Distinguir validade cadastral, posse de contato e comprovação de titularidade. Documentar prevenção de abuso e custos de verificação sem afirmar identidade garantida; testar também bloqueio e recurso contra avaliações indevidas."
+      ],
+      [
+        "Média",
+        "pp. 30–31 e 42; privacidade",
+        "A ocultação de contato e outros recursos são classificados como objetivo de LGPD atingido.",
+        "Apresentar matriz de dados, finalidades, retenção e acesso, e testes de autorização também por API, fotos e notificações. Distinguir controles implementados de avaliação completa de conformidade; examinar inferência de localização a partir de distâncias exibidas."
+      ],
+      [
+        "Média",
+        "pp. 27 e 36; validade e alimento",
+        "Prazo e expiração automática são apresentados como apoio à segurança alimentar.",
+        "Definir regras para cancelamento, armazenamento, descrição e confirmação da condição do alimento no momento da retirada. Validar o fluxo com participantes do público-alvo; data de validade isolada não comprova condição de consumo."
+      ],
+      [
+        "Baixa",
+        "pp. 29 e 40–41; redação e cenário",
+        "A senha é chamada de criptografada apesar do uso de bcrypt; as distâncias das duas ofertas não ficam totalmente rastreáveis ao Quadro 8.",
+        "Usar ‘hash de senha’ e apresentar coordenadas/distâncias sintéticas necessárias para conferir o cenário. Rever garantias absolutas como ‘ninguém se desloca à toa’ e aproximar as figuras essenciais das seções, mantendo o conjunto completo no apêndice."
+      ]
+    ],
+    "perguntas": [
+      "O que ocorre se a transação confirma a reserva e a API cai antes de publicar o evento no Redis?",
+      "Que métrica de impacto evita somar unidades incompatíveis e distingue reserva de alimento efetivamente aproveitado?"
+    ],
+    "nota_tecnica": 8.4,
+    "nota_final": 8.8,
+    "ajuste": 0.4,
+    "arquivo": "Vinícius_Freitas_TCC - F3520C5 - Vinicius Freitas.pdf",
+    "sha256": "62cecb9e5e421fae09d8e8d6a6750d260950cc1afb8781141c5c618a24dadc6a"
+  },
+  {
+    "id": "Vitor",
+    "ra": "G7870J2",
+    "aluno": "Vitor Aparecido Lavezzo",
+    "titulo": "Sistema inteligente para explicação e recomendação de ações diante de anomalias detectadas por regras e Machine Learning — AnomalyDetect",
+    "pontos": [
+      0.95,
+      1.35,
+      1.2,
+      1.85,
+      1.8,
+      1.35
+    ],
+    "meritos": "Avaliação diversificada: ablação, comparação de detectores, injeção de anomalias, ensaio controlado, carga e coleta real. Registra falsos alarmes, limitações do Isolation Forest e defeitos nas explicações, sem converter verificação numérica em prova de causa correta. Boa ligação entre resultados e decisões de implementação.",
+    "avaliacao": "Trabalho entre os mais maduros da turma, pela combinação de entrega e análise crítica. O principal objetivo voltado à compreensão por leigos continua sem avaliação humana, e os ganhos de detecção precisam ser isolados entre componentes equivalentes. A coleta curta, no ambiente do autor, ainda limita generalização e avaliação da versão ajustada.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 54–57, seção 4.8 e discussão",
+        "A clareza é julgada por modelos; o nível simples foi gerado após a coleta, sem participantes leigos.",
+        "Avaliar compreensão e escolha de ação em tarefas com usuários do público-alvo, comparando níveis e um alerta convencional. Conservar a avaliação automática como proxy; as notas dos juízes não demonstram compreensão humana."
+      ],
+      [
+        "Alta",
+        "pp. 47–48; comparação por camada",
+        "O sistema completo detecta dez casos contra oito das regras; um ganho vem do Isolation Forest e outro da previsão de disco, presente apenas na configuração completa.",
+        "Isolar os componentes na ablação: manter a previsão de disco em todas as configurações pertinentes e medir o ganho exclusivo do modelo. Distinguir detectar desvio de acertar o tipo nominal de incidente, pois o critério exato penaliza o detector genérico."
+      ],
+      [
+        "Alta",
+        "pp. 48–50 e 53–54; dados e ajustes",
+        "As anomalias do benchmark são injetadas em leituras reais; regras e limiar foram revisados com resultados da coleta.",
+        "Nomear o benchmark como base real com anomalias sintéticas e congelar uma versão para novo teste independente. Medir novamente sensibilidade a incidentes depois dos ajustes; menos avisos num período sem incidentes não demonstra manutenção da detecção real."
+      ],
+      [
+        "Alta",
+        "pp. 34–36 e 49–50; Isolation Forest e One-Class SVM",
+        "contamination e nu usam o mesmo valor, e o resultado depende do limiar de percentil, com baixa detecção em parte dos históricos longos.",
+        "Não presumir equivalência operacional apenas por igualar esses parâmetros. Comparar em taxas de falso alarme equivalentes, definir limiar no treino/validação e reportar precisão/recall e atraso no teste, além de AUC e variação com tamanho do histórico."
+      ],
+      [
+        "Alta",
+        "pp. 38, 52 e 56; verificação de números",
+        "99,4% dos valores citados conferem, mas 34 explicações tinham lacunas não detectadas pelo verificador.",
+        "Testar cobertura, omissão, unidade, referência trocada e associações causais falsas; revisar amostra humana. Apresentar taxa de explicações integralmente consistentes, não só taxa por número; coerência numérica não certifica a recomendação."
+      ],
+      [
+        "Média",
+        "p. 55, Tabela 7 e discussão",
+        "A média maior do Qwen é usada para inferir que autopreferência não elevou as notas do Sonnet.",
+        "Retirar essa inferência: juízes podem ter escalas e severidades diferentes. Usar avaliação cega, itens de calibração, repetição e concordância por critério; publicar prompts, versões exatas e dispersão das notas."
+      ],
+      [
+        "Média",
+        "pp. 51–52, seção 4.5",
+        "O teste de carga dura dois minutos por degrau, usa gerador no host e exclui geração de explicações; em sessenta computadores falham 211 de 240 envios.",
+        "Informar a base dos percentis e o destino dos envios malsucedidos. Repetir com gerador separado e duração suficiente para retreino/fila de IA, medindo CPU, memória, atraso de fila e perdas. Restringir a capacidade declarada às condições medidas."
+      ],
+      [
+        "Média",
+        "pp. 38 e 42–43; ações, dados e privacidade",
+        "O painel oferece encerramento de processos e isolamento de rede, com confirmação humana; os dados podem conter texto controlado por terceiros.",
+        "Demonstrar lista permitida de ações, autorização por computador, prevenção de repetição e auditoria; testar injeção de instruções e vazamento em caminhos/argumentos. Reproduzir as verificações na revisão publicada, cujo modelo difere do usado nos experimentos."
+      ]
+    ],
+    "perguntas": [
+      "Qual ganho de detecção permanece quando a previsão de disco é mantida igual nas configurações da ablação?",
+      "Uma pessoa sem formação técnica entende a causa e escolhe uma ação segura após ler a explicação?"
+    ],
+    "nota_tecnica": 8.5,
+    "nota_final": 8.9,
+    "ajuste": 0.4,
+    "arquivo": "Vitor_Aparecido Lavezzo_TCC - G7870J2 - Vitor Aparecido Lavezzo.pdf",
+    "sha256": "533d5ca2e82a3a812bddb63860c3094e5eb66bb573e92f8787130975252856c8"
+  },
+  {
+    "id": "Ygor",
+    "ra": "G84FJJ9",
+    "aluno": "Ygor Vinicius Gomes Pereira",
+    "titulo": "SafeWork: sistema inteligente de identificação e mitigação de riscos de acidentes de trabalho",
+    "pontos": [
+      0.9,
+      1.15,
+      0.95,
+      1.7,
+      1.0,
+      1.2
+    ],
+    "meritos": "Arquitetura de captura, inferência, alerta e persistência detalhada; regras temporais e de auditoria verificadas com detector simulado. Distingue adequadamente lógica funcional de qualidade do reconhecimento e reconhece limites de auditoria, câmera única e ausência de implantação industrial.",
+    "avaliacao": "Entrega de engenharia bem documentada, mas o núcleo de visão e a promessa de operação em tempo real ainda não têm validação empírica suficiente. Os testes simulados verificam estados e tempos, sem comprovar identificação dos EPIs. Algumas justificativas técnicas sobre limiares e atenuação da pele precisam de conferência antes de sustentar a lógica de risco apresentada.",
+    "apontamentos": [
+      [
+        "Alta",
+        "pp. 54–58; seções 4.2.6, 4.3 e 4.5",
+        "Há 15 FPS com detector simulado, e a seção de ambiente não informa hardware nem desempenho dos modelos reais.",
+        "Medir FPS, latência completa, perdas e recursos com pesos reais e hardware identificado. Avaliar vídeos rotulados de laboratório ou base pública, ainda que não haja acesso a uma fábrica; a restrição de campo não impede validar o núcleo visual."
+      ],
+      [
+        "Alta",
+        "pp. 30–31, seção 3.4.1 e Quadro 8",
+        "A classe helmet é mapeada para protetor auricular, e no-helmet para ausência de fone.",
+        "Documentar origem dos pesos, dataset e significado real dos rótulos com exemplos anotados. Se forem classes de capacete, apenas renomeá-las não as transforma em detector de protetor auricular; justificar documentalmente a eventual nomenclatura herdada."
+      ],
+      [
+        "Alta",
+        "pp. 31 e 57; limiares e assimetria dos erros",
+        "Aceitar presença de EPI com baixa confiança é descrito como escolha que favorece alerta indevido em vez de infração perdida.",
+        "Rever a direção do argumento: falso positivo de presença pode ocultar uma ausência real, produzindo falso negativo de infração. Definir matriz de erros no nível de infração e calibrar limiares, filtro e tempo segundo custos dos dois tipos de erro."
+      ],
+      [
+        "Alta",
+        "pp. 33–34, seção 3.4.5; p. 55",
+        "Pixels de pele recebem 35 e outros 255, apresentados como pesos na máscara dos histogramas.",
+        "Conferir como a ponderação é efetivamente aplicada. Se a máscara for passada diretamente a calcHist, valores não nulos selecionam pixels e não ponderam suas contribuições. Acrescentar teste que compare histogramas esperados com pesos explícitos; não afirmar defeito de código sem inspecionar essa operação.",
+        "opencv_hist"
+      ],
+      [
+        "Alta",
+        "p. 54, abertura da seção 4.3; pp. 59–60",
+        "O gerenciador final de câmeras e as mudanças de segurança não integraram os testes simulados.",
+        "Congelar a revisão final e executar regressão de troca de fonte, falha/retorno, regras por câmera e permissões. O retorno à câmera matriz não comprova continuidade da cobertura da zona que perdeu o vídeo; comunicar esse estado de indisponibilidade."
+      ],
+      [
+        "Média",
+        "pp. 32–35 e 55; assinaturas e calibração diferencial",
+        "Os testes cromáticos usam regiões sintéticas uniformes e o cadastro usa referências positivas/negativas.",
+        "Separar amostras de cadastro de teste e avaliar poses, iluminação, objetos semelhantes e tons de pele, com ablação de cada componente. Medir precisão/revocação por EPI e falso alerta por hora; uma correspondência de cor não comprova equipamento apropriado ou uso correto."
+      ],
+      [
+        "Média",
+        "pp. 42–43 e 57–59; associação e tempo",
+        "O estado de infração é temporal e o reforço de fone só ocorre se não há fone em todo o quadro.",
+        "Testar vários operadores, sobreposição, entrada/saída e troca de identidade entre quadros; esclarecer se os votos se acumulam por pessoa ou por cena. Corrigir a supressão global do reforço e testar infrações curtas versus oclusões sem depender só de cenas individuais."
+      ],
+      [
+        "Média",
+        "pp. 44–47 e 59; senha e auditoria",
+        "A senha usa SHA-256 direto e as evidências podem ser modificadas por acesso à pasta; o texto reconhece a ausência de verificação de integridade.",
+        "Usar derivação de senha com salt e custo ajustável, definir tentativas e permissões locais e testar falha de gravação/arquivo ausente. Implementar controles de integridade e retenção antes de tratar registros como prova inviolável; mascarar credencial na tela não protege seu armazenamento."
+      ]
+    ],
+    "perguntas": [
+      "Como comprovar que helmet, no modelo usado, significa realmente protetor auricular?",
+      "Qual taxa de infração perdida aparece quando limiares baixos aceitam equivocadamente um EPI presente?"
+    ],
+    "nota_tecnica": 6.9,
+    "nota_final": 7.3,
+    "ajuste": 0.4,
+    "arquivo": "Ygor_vinicius_TCC_SafeWork_Ygor.pdf",
+    "sha256": "c83fa75d159a78e72d397ddf5813065af1c79fd186e65b7d18e0f2809986e409"
+  },
+  {
+    "id": "isaac",
+    "ra": "G769368",
+    "aluno": "Isaac Vinícius de Carvalho Amorim",
+    "titulo": "TradeOn: desenvolvimento e avaliação experimental de um sistema automatizado para análise do mercado de criptomoedas",
+    "pontos": [
+      0.95,
+      1.35,
+      1.2,
+      1.75,
+      1.8,
+      1.35
+    ],
+    "meritos": "Forte maturidade na apresentação de resultados negativos, custos, sobreajuste e vieses. Distingue sinais de episódios, escore de probabilidade e resultado histórico de validação prospectiva. Corrige erros anteriores de forma rastreável, compara famílias de estratégias e mantém a conclusão fora da amostra como inconclusiva.",
+    "avaliacao": "Trabalho entre os mais sólidos em raciocínio experimental, com contribuição metodológica clara e fundamentação pertinente. A robustez ainda depende de acesso aos artefatos, cronologia verificável do pré-registro e correção das redenominações. Algumas expressões de retorno e inferência estatística precisam ser afinadas para evitar dar aos números um significado econômico maior do que o cálculo sustenta.",
+    "apontamentos": [
+      [
+        "Alta",
+        "p. 33, seção 4.1; p. 36, Tabela 3",
+        "102,20% de custos resulta de 511 × 0,2%; −87,86% é apresentado como retorno acumulado líquido.",
+        "Esclarecer se os valores são soma de retornos por episódio ou retorno de carteira. Apresentar capital alocado, sobreposição, ponderação, composição e curva patrimonial; sem isso, a soma em pontos percentuais não equivale a uma perda percentual do patrimônio."
+      ],
+      [
+        "Alta",
+        "pp. 15, 31–35; pré-registro e forward",
+        "O snapshot tem identificação de setembro, dados até julho e agosto/setembro são chamados de prospectivos.",
+        "Apresentar commits datados de hipóteses e congelamento anteriores à observação dos meses avaliados, hashes e logs. Distinguir teste histórico separado de acompanhamento efetivamente prospectivo; o identificador do snapshot, isoladamente, não comprova nem refuta a cronologia."
+      ],
+      [
+        "Alta",
+        "pp. 25 e 40; qualidade dos dados",
+        "A base ainda contém redenominações não ajustadas, reconhecidas nas limitações.",
+        "Corrigir ou excluir eventos afetados com regra documentada e repetir estratégias, benchmarks e cortes de cauda. Comparar antes/depois; controlar sobrevivência não elimina distorções mecânicas dos preços."
+      ],
+      [
+        "Alta",
+        "p. 25; bitemporalidade",
+        "Instante de ingestão e consulta histórica são descritos como reconstrução exata da informação disponível em qualquer data.",
+        "Distinguir data de mercado, disponibilidade pública original e ingestão no banco. Documentar revisões da fonte, calendário de negociação, deslistagem e seleção de liquidez com informação disponível à época; bitemporalidade local não prova ausência de antecipação na fonte."
+      ],
+      [
+        "Média",
+        "pp. 20 e 31–35; procedimentos estatísticos",
+        "São citados Newey-West, bootstrap em blocos, PSR e múltiplas tentativas, sem todos os parâmetros e resultados de critérios.",
+        "Publicar defasagens, tamanho de bloco, repetições, benchmark, anualização, subperíodos e lista de tentativas. Mostrar o cumprimento de cada critério por estratégia e discutir seleção entre famílias; incluir as premissas de alfa e poder no cálculo de ‘248 anos’."
+      ],
+      [
+        "Média",
+        "pp. 34–35; carry e intervalo",
+        "A média de dois meses é comparada ao intervalo da média histórica, e margem/liquidação não foram modeladas.",
+        "Não interpretar o intervalo da média histórica como intervalo preditivo para dois meses. Completar contabilidade das duas pernas, financiamento, base e margem e demonstrar sensibilidade; manter a conclusão prospectiva indeterminada."
+      ],
+      [
+        "Média",
+        "pp. 26, 30 e 33–34; componente técnico e IA",
+        "O erro 1m/1M é corrigido em agosto; correlações por componente sustentam a explicação de que o motor destrói o ordenamento.",
+        "Separar versões e períodos antes/depois e acrescentar ablação com mesma amostra de decisões. Informar modelo, prompt, falhas e configuração da IA; neutralidade não distingue falta de capacidade de problema de integração."
+      ],
+      [
+        "Média",
+        "pp. 15–16, 25 e 31–40; reprodutibilidade",
+        "Há descrição de snapshots, protocolos e testes, mas a lista de referências não oferece um caminho explícito para todos os artefatos próprios.",
+        "Disponibilizar repositório/versionamento, manifesto e checksums, scripts e dados distribuíveis, ou instruções para reconstruí-los. Registrar horizonte e política de carteira por estratégia e harmonizar unidades na comparação; o resultado metodológico deve poder ser repetido por outro avaliador."
+      ]
+    ],
+    "perguntas": [
+      "−87,86% representa retorno de uma carteira implementável ou soma de retornos de episódios com capital e sobreposição diferentes?",
+      "Quais registros comprovam que as regras estavam congeladas antes de agosto e setembro e quais conclusões mudam ao corrigir redenominações?"
+    ],
+    "nota_tecnica": 8.4,
+    "nota_final": 8.8,
+    "ajuste": 0.4,
+    "arquivo": "isaac_Carvalho _TCC_TradeOn_v2.7.pdf",
+    "sha256": "bb6f6bfcbfbeddb8a07a0fd8f29a6c1e5d436322e1b8fb366e4a9bed932170af"
+  }
+]
